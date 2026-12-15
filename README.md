@@ -1,4 +1,4 @@
-# Slice & Dice [![Netlify Status](https://api.netlify.com/api/v1/badges/358677dc-8fea-4306-af7e-3163e9d12da0/deploy-status)](https://app.netlify.com/projects/slicendiceit/deploys)
+# Slice & Dice
 
 > _To slice and dice is to break a body of information down into smaller parts or to examine it from different viewpoints so that you can understand it better._
 
@@ -6,14 +6,17 @@ Questo è **Slice & Dice**, una piccola directory di sistemi di gioco per gli as
 
 ## Stack Tecnologico
 
-- **Next.js 16** - Framework React per la produzione
-- **React 19** - Framework UI
-- **MDX** - Per la gestione dei contenuti
-- **Tailwind CSS** - Per lo styling
+- **Astro 7** - Sito statico
+- **Markdown** con **[JAAMD](https://docs.jaamd.org)** - Per i contenuti e le direttive (`:::center`, `:::toc`, ...)
+- **React 19** - Isole interattive: menu e grafici
 - **Recharts** - Per la visualizzazione dei dati
+- **Tailwind CSS** - Per lo styling
 - **TypeScript** - Per la type safety
+- **Cloudflare Workers** - Hosting degli asset statici
 
 ## Come Iniziare
+
+Serve Node.js 22.23.4 o successivo: con [mise](https://mise.jdx.dev) basta `mise install` (`mise.toml`). `.node-version` dà la stessa versione alle build di Cloudflare.
 
 1. Clona il repository
 2. Installa le dipendenze:
@@ -28,31 +31,44 @@ pnpm install
 pnpm dev
 ```
 
-4. Build per la produzione:
+4. Build per la produzione, in `dist/`:
 
 ```sh
 pnpm build
 ```
 
-5. Avvia il server di produzione:
+5. Prova la build come la servirà Cloudflare:
 
 ```sh
-pnpm start
+pnpm preview
 ```
-
-L'applicazione sarà disponibile all'indirizzo `http://localhost:3000`
 
 ## Struttura del Progetto
 
-- [`docs`](docs) - Documentazione MDX e contenuti
-- [`src`](src) - Codice sorgente
+- [`docs`](docs) - I contenuti, in Markdown: una cartella per sezione. Come scriverli: [CONTRIBUTING.md](CONTRIBUTING.md)
+- [`src/pages`](src/pages) - Le pagine e i loro indirizzi
+- [`src/components`](src/components) - Componenti Astro e isole React (menu, grafici)
+- [`src/lib/markdown/directives.ts`](src/lib/markdown/directives.ts) - Le direttive proprie del sito
+- [`src/styles/global.css`](src/styles/global.css) - Gli stili, compresi quelli dei contenuti
 - [`public`](public) - Asset statici
 
 ## Sviluppo
 
-- Usa `pnpm lint` per eseguire i controlli ESLint
-- Il progetto usa Prettier per la formattazione del codice
-- TypeScript è configurato per il type checking
+- `pnpm lint` esegue oxlint, `pnpm fmt` formatta con oxfmt (i contenuti in `docs/` restano come sono scritti)
+- `pnpm check` esegue il type checking di Astro
+
+## Deploy
+
+Il sito è un Worker di Cloudflare senza codice, che serve solo i file di `dist/` ([`wrangler.jsonc`](wrangler.jsonc)). Con Workers Builds:
+
+- **Build command:** `pnpm build`
+- **Deploy command:** `pnpm exec wrangler deploy`
+
+Il nome del Worker nella dashboard deve corrispondere a `name` in `wrangler.jsonc`.
+
+## Un blog con JAAB
+
+Un blog su `/blog` si aggiunge con [JAAB](https://docs.jaamd.org/jaab) e la sua opzione `layout`: un layout del blog che avvolge `src/layouts/Base.astro`, il cui slot `head` accoglie già i metadati di JAAB. JAAB configura JAAMD da sé: quando lo si aggiunge, va tolto `jaamd()` da `astro.config.mjs`.
 
 ## Contributi
 
