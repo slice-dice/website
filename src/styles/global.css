@@ -1,0 +1,270 @@
+@import 'tailwindcss';
+
+/* Markdown is rendered by the integration, not written in the sources Tailwind scans. */
+@source '../lib/markdown';
+
+@theme {
+    --color-background: var(--background);
+    --color-foreground: var(--foreground);
+}
+
+/*
+  Tailwind CSS v4 borders default to `currentcolor`: the site was designed with
+  v3's gray-200.
+*/
+@layer base {
+    *,
+    ::after,
+    ::before,
+    ::backdrop,
+    ::file-selector-button {
+        border-color: var(--color-gray-200, currentcolor);
+    }
+}
+
+:root {
+    --background: #1e1e1e;
+    --foreground: #171717;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    color: var(--foreground);
+    background: var(--background);
+    font-family: var(--font-barlow), Arial, Helvetica, sans-serif;
+}
+
+article blockquote p {
+    margin-bottom: 0 !important;
+}
+
+/*
+  The site's Markdown, inside `.sd-article`. JAAMD's own stylesheet applies to
+  `.jaamd-content` only, so these rules are the whole look of the articles.
+*/
+@layer components {
+    .sd-article {
+        & p {
+            @apply m-0 mb-6 p-5 text-justify text-[100%];
+        }
+
+        & h1 {
+            @apply m-0 mb-4 p-0 text-2xl font-bold wrap-break-word text-[#CC4A49] sm:mb-6 sm:text-3xl lg:mb-7 lg:text-4xl xl:mb-8 xl:text-5xl;
+        }
+
+        /* A green band, as wide as the text: the padding below stays white. */
+        & h2 {
+            @apply m-0 mb-8 bg-[#094f56] bg-clip-content p-0 pb-4 text-center text-[1.75rem] leading-7.5 font-bold wrap-break-word text-white;
+        }
+
+        /* A red label, narrower than the text. */
+        & h3 {
+            @apply mx-auto mt-4 mb-3 w-[80%] bg-[#CC4A49] p-0 text-center text-[1.4rem] leading-7.5 font-bold wrap-break-word text-white sm:w-[30%] lg:w-[20%];
+        }
+
+        & blockquote {
+            @apply relative mb-8 border-l-4 border-[#094f56];
+        }
+
+        & a {
+            @apply text-[#CC4A49] underline hover:no-underline;
+        }
+
+        /*
+          Natural size, up to 640px: the width the Next site served its images at.
+          A portrait keeps the width it is given.
+        */
+        & img:not([width]) {
+            @apply h-auto w-auto max-w-[min(100%,640px)];
+        }
+
+        & hr {
+            @apply my-8 border-t-2 border-[#094f56];
+        }
+    }
+
+    /* Directives: src/lib/markdown/directives.ts */
+    .sd-article {
+        & .sd-center {
+            @apply mx-auto w-[80%];
+        }
+
+        & .sd-anchor {
+            visibility: hidden;
+        }
+
+        & .sd-image-block {
+            @apply mb-6 pb-4;
+        }
+
+        /* As wide as its image, which is at most 640px. */
+        & .sd-figure {
+            @apply mx-auto w-fit max-w-[min(100%,640px)] border-y-[5px] border-[#CC4A49];
+        }
+
+        & .sd-figure-rounded {
+            @apply overflow-hidden rounded-full border-y-0;
+        }
+
+        & .sd-caption {
+            @apply mt-2 mb-0 p-0 text-center text-[12px] text-black/50;
+        }
+
+        & h3.sd-shopping-tips {
+            @apply mt-4 mb-3 w-[80%] rounded-sm bg-[#094f56] p-1.25 text-[1.225rem] sm:w-[40%] lg:w-[20%];
+        }
+
+        /* The banners on the contacts page, in HTML. */
+        & .sd-banners {
+            @apply mt-11 flex flex-col items-center justify-center;
+        }
+
+        & .sd-od6-strength {
+            color: #cc4a48;
+        }
+
+        & .sd-od6-agility {
+            color: #588c73;
+        }
+
+        & .sd-od6-intelligence {
+            color: #3282a6;
+        }
+
+        & .sd-od6-charisma {
+            color: #88578b;
+        }
+    }
+
+    /* Tables, written in HTML: `<div class="sd-table"><table>`. */
+    .sd-article {
+        & .sd-table {
+            @apply mb-4 overflow-x-auto pb-6;
+        }
+
+        & table {
+            @apply w-full table-fixed;
+        }
+
+        & th {
+            @apply border px-[0.6rem] py-[0.4rem] text-center text-base font-bold lg:text-lg xl:text-xl;
+        }
+
+        & td {
+            @apply border px-[0.6rem] py-[0.4rem] text-center text-base lg:text-lg xl:text-xl;
+        }
+
+        & td[align='left'] {
+            @apply text-left;
+        }
+    }
+
+    /*
+      JAAMD's `:::toc`, as one line of links: "Indice. A - B - C". The list's
+      line breaks would show as spaces: the containers get no font size, and the
+      title and items 80% of the article's.
+    */
+    .sd-article .jaamd-toc {
+        @apply mb-8 text-justify text-[length:0] text-[#CC4A49];
+
+        & .jaamd-toc-title,
+        & li {
+            @apply inline text-[0.85rem] lg:text-[0.9rem] xl:text-[0.95rem];
+        }
+
+        & .jaamd-toc-title {
+            @apply m-0 p-0 font-bold;
+        }
+
+        & ul,
+        & ol {
+            @apply inline;
+        }
+
+        & li {
+            @apply ml-2;
+        }
+
+        & li + li::before {
+            @apply mr-2;
+            content: ' - ';
+        }
+    }
+
+    /* The rules of an interactive graph, folded under a green bar. */
+    .sd-article details.sd-graph-rule {
+        @apply mb-8;
+        interpolate-size: allow-keywords;
+
+        & summary {
+            @apply flex w-full cursor-pointer list-none items-center justify-between rounded-lg bg-[#094f56] px-4 py-2 text-left text-lg font-bold text-white transition-colors duration-300 ease-in-out hover:bg-[#0c6b75];
+
+            &::-webkit-details-marker {
+                display: none;
+            }
+
+            /* lucide's chevron-down. */
+            &::after {
+                @apply size-6 bg-current transition-transform duration-300 ease-in-out;
+                content: '';
+                mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E")
+                    center / contain no-repeat;
+            }
+        }
+
+        &[open] summary::after {
+            @apply rotate-180;
+        }
+
+        &::details-content {
+            @apply h-0 overflow-hidden;
+            transition:
+                height 500ms ease-in-out,
+                content-visibility 500ms allow-discrete;
+        }
+
+        &[open]::details-content {
+            @apply h-auto;
+        }
+    }
+
+    /* In place of a graph until it mounts; heights close to the graphs' own. */
+    .sd-graph-loading {
+        @apply flex h-155 flex-col items-center justify-center gap-4 rounded-lg bg-gray-50 text-sm text-gray-500 sm:h-150;
+    }
+
+    .sd-graph-loading-spinner {
+        @apply size-8 animate-spin rounded-full border-4 border-[#CC4A49]/25 border-t-[#CC4A49] motion-reduce:animate-none;
+    }
+
+    /* Per-section variations. */
+    .sd-home p {
+        @apply text-[120%];
+    }
+
+    .sd-game-design-101 {
+        & h4 {
+            @apply m-0 mb-6 text-justify text-[90%] italic;
+        }
+
+        & h5 {
+            @apply m-0 mb-4 px-5 text-justify font-bold text-[#cc4a49];
+        }
+
+        & .sd-figure img:not([width]) {
+            width: 423px;
+        }
+
+        & .sd-caption {
+            @apply mb-4 text-[1rem];
+        }
+
+        /* A portrait without caption keeps the space the caption would take. */
+        & .sd-image-author > .sd-figure:last-child {
+            @apply mb-4;
+        }
+    }
+}

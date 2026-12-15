@@ -1,0 +1,23 @@
+---
+import { getRoutes } from '@/lib/content'
+import { Navbar } from './Navbar'
+import { NavMenu } from './NavMenu'
+
+const routes = await getRoutes()
+const currentPath = Astro.url.pathname
+---
+
+<!-- Above the hero: the transition name makes both stacking contexts, and the dropdowns overlap the hero. -->
+<header transition:name="site-header" class="relative z-20 border-b bg-white px-6 sm:px-8 md:px-12 lg:px-16 xl:px-20">
+    <div class="flex flex-wrap items-center py-4 sm:py-6 md:py-8 lg:py-10 xl:py-12">
+        <div class="m-0 my-auto flex max-w-full flex-col items-center p-0">
+            <p class="m-0 p-0 text-[1.5rem] leading-[1.4] font-bold sm:text-[1.75rem] sm:leading-[1.4] lg:text-[2rem] lg:leading-[1.4] xl:text-[2.25rem] xl:leading-[1.4]">
+                <a href="/" class="transition-color duration-300 ease-in-out hover:text-[#CC4A49]">
+                    Slice & Dice
+                </a>
+            </p>
+        </div>
+        <NavMenu client:load routes={routes} currentPath={currentPath} />
+        <Navbar client:load routes={routes} currentPath={currentPath} />
+    </div>
+</header>

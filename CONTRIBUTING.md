@@ -33,97 +33,115 @@ Questo è un paragrafo normale. Il testo verrà giustificato automaticamente.
 ```markdown
 [Testo del link](https://esempio.com)
 
-<Link href={`/grafici-interattivi/nome-sistema`}>QUI</Link>
+[QUI](/grafici-interattivi/nome-sistema)
 ```
 
-- Usa `Testo` per link esterni
-- Per link interni al sito, usa il componente `<Link>` come mostrato
+- Usa `[Testo](https://esempio.com)` per i link esterni
+- Per i link interni al sito, scrivi il percorso a partire da `/`, senza il dominio
 
-## Componenti speciali
+## Blocchi speciali
 
-### Tabella dei contenuti
+I contenuti sono file Markdown (`.md`). I blocchi propri del sito si scrivono come **direttive**: `:::nome` apre un blocco e `:::` lo chiude, `::nome[testo]` è un elemento su una riga sola, `:nome[testo]` sta dentro una frase.
+
+### Indice
 
 ```markdown
-<TableOfContent
-ids={
-    [
-        {
-            id: "intro",
-            title: "Introduzione"
-        },
-        {
-            id: "meccaniche",
-            title: "Meccaniche di gioco"
-        }
-    ]
-}
-/>
+:::toc[Indice.]
+
+- [Introduzione](#intro)
+- [Meccaniche di gioco](#meccaniche)
+
+:::
 ```
 
-Posiziona la tabella dei contenuti all'inizio del documento, subito dopo il titolo principale.
+Posiziona l'indice all'inizio del documento, subito dopo il titolo principale.
 
 ### Ancore per la navigazione
 
 ```markdown
-<Anchor id="intro" />
+::anchor{#intro}
+
 ## Introduzione
 ```
 
-Inserisci un'ancora prima di ogni sezione che hai elencato nella tabella dei contenuti.
+Inserisci un'ancora prima di ogni sezione che hai elencato nell'indice: il testo dopo `#` è quello del link (`#intro`).
 
 ### Blocchi di immagini
 
 ```markdown
-<ImageBlock>
-    <Image>![Descrizione dell'immagine](/images/sistemi-di-gioco/nome-immagine.jpg 'Titolo dell'immagine')</Image>
-    <ImageCaption>Testo della didascalia, eventualmente con <Link href={`/qualcosa`}>link</Link>.</ImageCaption>
-</ImageBlock>
+:::image
+![Descrizione dell'immagine](/images/sistemi-di-gioco/nome-immagine.jpg 'Titolo dell'immagine')
+
+Testo della didascalia, eventualmente con un [link](/qualcosa).
+:::
 ```
 
-Per immagini rotonde, aggiungi `rounded={true}` al tag Image:
+La prima riga è l'immagine, il paragrafo dopo (facoltativo) è la didascalia. Per un'immagine rotonda:
 
 ```markdown
-<Image rounded={true}>![Descrizione](/images/nome-immagine.jpg 'Titolo')</Image>
+:::image{.rounded}
+![Descrizione](/images/nome-immagine.jpg 'Titolo')
+:::
+```
+
+Per il ritratto di un autore, con dimensioni fisse:
+
+```markdown
+:::image{.rounded .author src="/images/game-design-101/nome-autore.jpg" alt="Nome Autore" width="300" height="300"}
+_Nome Autore_ in un disegno di...
+:::
 ```
 
 ### Blocchi di testo centrati
 
 ```markdown
-<CenterBlock>
-    Questo testo sarà centrato e occuperà l'80% della larghezza disponibile. Utile per evidenziare concetti importanti o parti esplicative.
-</CenterBlock>
+:::center
+Questo testo sarà centrato e occuperà l'80% della larghezza disponibile. Utile per evidenziare concetti importanti o parti esplicative.
+:::
 ```
 
 ### Tabelle
 
-```markdown
-<Table>
-    <Thead>
-        <Tr>
-            <Th>Intestazione 1</Th>
-            <Th>Intestazione 2</Th>
-        </Tr>
-    </Thead>
-    <Tbody>
-        <Tr>
-            <Td>Valore 1</Td>
-            <Td>Valore 2</Td>
-        </Tr>
-        <Tr>
-            <Td align="left">Allineamento a sinistra</Td>
-            <Td align="center">Allineamento al centro</Td>
-        </Tr>
-    </Tbody>
-</Table>
+Le tabelle si scrivono in HTML, dentro `<div class="sd-table">`. Dentro l'HTML il Markdown non funziona: usa `<strong>`, `<em>` e `<a href="...">`. Non lasciare righe vuote dentro la tabella.
+
+```html
+<div class="sd-table">
+    <table>
+        <thead>
+            <tr>
+                <th>Intestazione 1</th>
+                <th>Intestazione 2</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Valore 1</td>
+                <td>Valore 2</td>
+            </tr>
+            <tr>
+                <td align="left"><strong>Allineamento a sinistra</strong></td>
+                <td>Allineamento al centro</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
 ```
 
-Per l'allineamento del testo nelle celle, usa `align="left"`, `align="center"` o `align="right"`.
+Le celle sono centrate: per allinearle a sinistra usa `align="left"`.
+
+### Caratteristiche di OpenD6
+
+```markdown
+:od6-strength[**FORZA**] 1d
+```
+
+Colorano il testo come le caratteristiche di OpenD6: `od6-strength`, `od6-agility`, `od6-intelligence`, `od6-charisma`.
 
 ### Link per acquisti
 
 ```markdown
-<ShoppingTips>Acquista su [Amazon](https://amazon.it/link-al-libro) (ITA)</ShoppingTips>
-<ShoppingTips>Acquista su [DriveThruRPG](https://drivethru.com/libro) (ENG)</ShoppingTips>
+::shopping-tips[Acquista su [Amazon](https://amazon.it/link-al-libro) (ITA)]
+::shopping-tips[Acquista su [DriveThruRPG](https://drivethru.com/libro) (ENG)]
 ```
 
 Posiziona questi link alla fine del documento.
@@ -131,8 +149,8 @@ Posiziona questi link alla fine del documento.
 ## Struttura consigliata per un nuovo sistema
 
 1. **Titolo** (`# Nome Sistema`)
-2. **Tabella dei contenuti** (`<TableOfContent>`)
-3. **Introduzione** con ancora (`<Anchor id="intro" />`)
+2. **Indice** (`:::toc`)
+3. **Introduzione** con ancora (`::anchor{#intro}`)
 4. **Punti di forza e debolezza**
 5. **Creazione del personaggio**
 6. **Meccaniche di gioco**
@@ -141,53 +159,55 @@ Posiziona questi link alla fine del documento.
 9. **Combattimento**
 10. **Danni e guarigione**
 11. **Accorgimenti per il play by chat**
-12. **Link per gli acquisti** (`<ShoppingTips>`)
+12. **Link per gli acquisti** (`::shopping-tips`)
 
 ## Suggerimenti pratici
 
 - Usa le immagini con dimensioni appropriate (non troppo pesanti)
 - Mantieni la formattazione coerente con gli altri sistemi già presenti
 - Usa i blocchi citazione (`>`) per evidenziare regole o punti importanti
-- Sfrutta i blocchi centrati (`<CenterBlock>`) per migliorare la leggibilità del testo
+- Sfrutta i blocchi centrati (`:::center`) per migliorare la leggibilità del testo
 - Ogni sezione principale dovrebbe avere la sua ancora per la navigazione
-- Verifica sempre che i link nella tabella dei contenuti corrispondano alle ancore nel testo
+- Verifica sempre che i link dell'indice corrispondano alle ancore nel testo
 
 ## Esempio minimo di struttura
 
 ```markdown
+---
+title: 'Nome del Sistema'
+order: 10
+---
+
 # Nome del Sistema
 
-<TableOfContent
-ids={
-    [
-        {
-            id: "intro",
-            title: "Introduzione"
-        },
-        {
-            id: "meccaniche",
-            title: "Meccaniche di gioco"
-        }
-    ]
-}
-/>
+:::toc[Indice.]
 
-<Anchor id="intro" />
+- [Introduzione](#intro)
+- [Meccaniche di gioco](#meccaniche)
+
+:::
+
+::anchor{#intro}
+
 ## Introduzione
-<CenterBlock>
-    Questo sistema di gioco è stato creato per... ecc.
-</CenterBlock>
 
-<ImageBlock>
-    <Image>![Illustrazione](/images/sistemi-di-gioco/nome-immagine.jpg 'Titolo')</Image>
-    <ImageCaption>Descrizione dell'immagine e crediti.</ImageCaption>
-</ImageBlock>
+:::center
+Questo sistema di gioco è stato creato per... ecc.
+:::
 
-<Anchor id="meccaniche" />
+:::image
+![Illustrazione](/images/sistemi-di-gioco/nome-immagine.jpg 'Titolo')
+
+Descrizione dell'immagine e crediti.
+:::
+
+::anchor{#meccaniche}
+
 ## Meccaniche di gioco
+
 > Regola principale: lancia i dadi e ottieni un successo se...
 
-<ShoppingTips>Acquista su [Amazon](https://amazon.it/link) (ITA)</ShoppingTips>
+::shopping-tips[Acquista su [Amazon](https://amazon.it/link) (ITA)]
 ```
 
-Ricorda di salvare il file con l'estensione `.mdx` e nominarlo con il nome del sistema in formato URL-friendly (tutto minuscolo, trattini invece di spazi).
+Salva il file con l'estensione `.md` nella cartella della sezione (ad esempio `docs/sistemi-di-gioco/`), con il nome del sistema in formato URL-friendly (tutto minuscolo, trattini invece di spazi): il nome del file è l'indirizzo della pagina. Nell'intestazione, `title` è il nome nei menu e `order` la posizione.

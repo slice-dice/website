@@ -1,18 +1,15 @@
-'use client'
+import { createContext, useContext } from 'react'
+import { isActivePath } from '@/data/routes'
 
-import { usePathname } from 'next/navigation'
-import { useMemo } from 'react'
+/** The path of the page, given by Astro to the menu islands. */
+export const CurrentPathContext = createContext<string>('/')
 
 type UseActiveLink = {
     isActiveLink: boolean
 }
 
 export function useActiveLink(href: string): UseActiveLink {
-    const pathname = usePathname()
+    const currentPath = useContext(CurrentPathContext)
 
-    const isActiveLink = useMemo(() => {
-        return pathname === href
-    }, [pathname, href])
-
-    return { isActiveLink }
+    return { isActiveLink: isActivePath(currentPath, href) }
 }
