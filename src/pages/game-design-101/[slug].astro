@@ -1,0 +1,73 @@
+---
+import type { GetStaticPaths } from 'astro'
+import { render, type CollectionEntry } from 'astro:content'
+import Article from '@/components/Article.astro'
+import CategoriesList from '@/components/CategoriesList.astro'
+import Main from '@/components/Main.astro'
+import MainFooter from '@/components/MainFooter.astro'
+import Base from '@/layouts/Base.astro'
+import { getSortedEntries } from '@/lib/content'
+
+type Entry = CollectionEntry<'gameDesign101'>
+
+export const getStaticPaths = (async () => {
+    const articles = await getSortedEntries('gameDesign101')
+
+    return articles.map((article, index) => {
+        return {
+            params: { slug: article.id },
+            props: {
+                article,
+                previous: articles[index - 1],
+                next: articles[index + 1],
+            },
+        }
+    })
+}) satisfies GetStaticPaths
+
+interface Props {
+    article: Entry
+    previous: Entry | undefined
+    next: Entry | undefined
+}
+
+const { article, previous, next } = Astro.props
+const { Content } = await render(article)
+
+const neighbourTitleClass =
+    'text-[1.25rem] leading-[1.4] font-bold text-[#CC4A49] no-underline hover:text-[#e36355] focus:outline-dotted active:text-[#e36355] lg:text-[1.375rem] lg:leading-[1.4] xl:text-[1.5rem] xl:leading-[1.4]'
+---
+
+<Base title={article.data.title} description={article.data.description}>
+    <Main>
+        <Article section="game-design-101">
+            <header>
+                <CategoriesList categories={article.data.categories} />
+                <h1>{article.data.title}</h1>
+            </header>
+            <Content />
+        </Article>
+    </Main>
+    <MainFooter>
+        <nav class="mx-auto my-0 w-full max-w-280">
+            <div class="flex">
+                {previous && (
+                    <div class="m-0 w-1/2 pr-4 wrap-break-word">
+                        <a href={`/game-design-101/${previous.id}`}>
+                            <span class="block text-black/50">&laquo; Articolo precedente</span>
+                            <h3 class={neighbourTitleClass}>{previous.data.title}</h3>
+                        </a>
+                    </div>
+                )}
+                {next && (
+                    <div class="m-0 w-1/2 pl-4 text-right wrap-break-word">
+                        <a href={`/game-design-101/${next.id}`}>
+                            <span class="block text-black/50">Articolo successivo &raquo;</span>
+                            <h3 class={neighbourTitleClass}>{next.data.title}</h3>
+                        </a>
+                    </div>
+                )}
+            </div>
+        </nav>
+    </MainFooter>
+</Base>

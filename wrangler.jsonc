@@ -1,0 +1,14 @@
+{
+    "$schema": "./node_modules/wrangler/config-schema.json",
+    // A Worker with no script: it serves the static build in dist/, so its requests are free.
+    "name": "slicendice",
+    "compatibility_date": "2026-12-01",
+    "assets": {
+        "directory": "./dist",
+        // `/faq` serves faq/index.html, and `/faq/` redirects to it.
+        "html_handling": "drop-trailing-slash",
+        // Missing pages get the site's 404.
+        "not_found_handling": "404-page",
+    },
+    "routes": [{ "pattern": "www.slicendice.it", "custom_domain": true }],
+}

@@ -1,0 +1,22 @@
+---
+import { getEntry, render } from 'astro:content'
+import Article from '@/components/Article.astro'
+import Main from '@/components/Main.astro'
+import Base from '@/layouts/Base.astro'
+
+const about = await getEntry('pages', 'about')
+
+if (!about) {
+    throw new Error('docs/about.md is missing')
+}
+
+const { Content } = await render(about)
+---
+
+<Base>
+    <Main>
+        <Article section="home">
+            <Content />
+        </Article>
+    </Main>
+</Base>

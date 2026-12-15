@@ -1,0 +1,81 @@
+---
+import { Font } from 'astro:assets'
+import Footer from '@/components/Footer.astro'
+import Header from '@/components/Header.astro'
+import Hero from '@/components/Hero.astro'
+import '@/styles/global.css'
+
+interface Props {
+    /** The page's own title, without the site's. */
+    title?: string | undefined
+    description?: string | undefined
+}
+
+const SITE_NAME = 'Slice & Dice'
+const DEFAULT_DESCRIPTION = 'Regole e sistemi per il tuo gioco di ruolo'
+const KEYWORDS = [
+    'Slice & Dice',
+    'Giochi di ruolo',
+    'Regole',
+    'Sistemi',
+    'Dadi',
+    'Dungeon Master',
+    'Giocatore',
+    'Play by Chat',
+    'Play by Forum',
+]
+
+const { title, description = DEFAULT_DESCRIPTION } = Astro.props
+const fullTitle = title ? `${title} | ${SITE_NAME}` : SITE_NAME
+// Without the trailing slash Astro may give the path, like every link of the site.
+const canonicalPath = Astro.url.pathname.replace(/(.)\/+$/, '$1')
+const canonical = new URL(canonicalPath, Astro.site)
+const socialImage = new URL('/banner.png', Astro.site)
+---
+
+<!doctype html>
+<html lang="it">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <Font cssVariable="--font-barlow" preload />
+        <link rel="icon" href="/favicon.ico" />
+        <link rel="sitemap" href="/sitemap-index.xml" />
+
+        <!-- Default metadata; a layout of the blog (JAAB) replaces it through this slot. -->
+        <slot name="head">
+            <title>{fullTitle}</title>
+            <meta name="description" content={description} />
+            <meta name="keywords" content={KEYWORDS.join(',')} />
+            <meta name="robots" content="index, follow" />
+            <meta
+                name="googlebot"
+                content="index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+            />
+            <link rel="canonical" href={canonical} />
+            <meta property="og:title" content={fullTitle} />
+            <meta property="og:description" content={description} />
+            <meta property="og:url" content={canonical} />
+            <meta property="og:site_name" content={SITE_NAME} />
+            <meta property="og:locale" content="it_IT" />
+            <meta property="og:image" content={socialImage} />
+            <meta property="og:image:alt" content={SITE_NAME} />
+            <meta property="og:type" content="website" />
+            <meta name="twitter:card" content="summary_large_image" />
+            <meta name="twitter:creator" content="@SliceAndDice" />
+            <meta name="twitter:title" content={fullTitle} />
+            <meta name="twitter:description" content={description} />
+            <meta name="twitter:image" content={socialImage} />
+        </slot>
+    </head>
+    <body class="px-0 antialiased sm:px-4 md:px-6 lg:px-8">
+        <div class="mx-auto my-0 w-full max-w-360 overflow-hidden bg-white p-0">
+            <Header />
+            <Hero />
+            <div class="px-6 pt-6 pb-0 sm:px-8 sm:pt-8 lg:px-16 lg:pt-16 xl:px-20 xl:pt-20">
+                <slot />
+            </div>
+            <Footer />
+        </div>
+    </body>
+</html>

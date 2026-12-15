@@ -1,0 +1,37 @@
+---
+import type { GetStaticPaths } from 'astro'
+import { getCollection, render, type CollectionEntry } from 'astro:content'
+import Article from '@/components/Article.astro'
+import Main from '@/components/Main.astro'
+import Base from '@/layouts/Base.astro'
+
+export const getStaticPaths = (async () => {
+    // Pages of docs/ shown by a route of their own: the home and Game Design 101's index.
+    // Declared here: getStaticPaths cannot read the component's other constants.
+    const sectionPages = new Set(['about', 'game-design-101'])
+    const pages = await getCollection('pages')
+
+    return pages
+        .filter((page) => {
+            return !sectionPages.has(page.id)
+        })
+        .map((page) => {
+            return { params: { slug: page.id }, props: { page } }
+        })
+}) satisfies GetStaticPaths
+
+interface Props {
+    page: CollectionEntry<'pages'>
+}
+
+const { page } = Astro.props
+const { Content } = await render(page)
+---
+
+<Base title={page.data.title} description={page.data.description}>
+    <Main>
+        <Article>
+            <Content />
+        </Article>
+    </Main>
+</Base>

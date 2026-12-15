@@ -1,0 +1,32 @@
+---
+import type { GetStaticPaths } from 'astro'
+import { getCollection, render, type CollectionEntry } from 'astro:content'
+import Article from '@/components/Article.astro'
+import Main from '@/components/Main.astro'
+import Base from '@/layouts/Base.astro'
+
+export const getStaticPaths = (async () => {
+    const systems = await getCollection('systems')
+
+    return systems.map((system) => {
+        return { params: { slug: system.id }, props: { system } }
+    })
+}) satisfies GetStaticPaths
+
+interface Props {
+    system: CollectionEntry<'systems'>
+}
+
+const { system } = Astro.props
+const { title } = system.data
+const description = system.data.description ?? `Pagina dedicata al sistema di gioco ${title}`
+const { Content } = await render(system)
+---
+
+<Base title={title} description={description}>
+    <Main>
+        <Article section="system">
+            <Content />
+        </Article>
+    </Main>
+</Base>

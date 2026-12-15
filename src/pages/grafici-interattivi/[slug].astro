@@ -1,0 +1,34 @@
+---
+import type { GetStaticPaths } from 'astro'
+import { getCollection, render, type CollectionEntry } from 'astro:content'
+import Article from '@/components/Article.astro'
+import Graph from '@/components/graphs/Graph.astro'
+import Main from '@/components/Main.astro'
+import Base from '@/layouts/Base.astro'
+
+export const getStaticPaths = (async () => {
+    const graphs = await getCollection('graphs')
+
+    return graphs.map((graph) => {
+        return { params: { slug: graph.id }, props: { graph } }
+    })
+}) satisfies GetStaticPaths
+
+interface Props {
+    graph: CollectionEntry<'graphs'>
+}
+
+const { graph } = Astro.props
+const { title } = graph.data
+const description = graph.data.description ?? `Pagina dedicata al grafico interattivo per ${title}`
+const { Content } = await render(graph)
+---
+
+<Base title={title} description={description}>
+    <Main>
+        <Article section="graph">
+            <Content />
+            <Graph slot="after" slug={graph.id} />
+        </Article>
+    </Main>
+</Base>

@@ -1,0 +1,34 @@
+---
+/**
+ * The interactive graph of a game system. Each one is a React island, rendered
+ * in the browser only: the graphs start from random rolls, which the server
+ * could not render the same way.
+ *
+ * Astro needs the hydrated components written out, so they are listed here
+ * rather than looked up in a map.
+ */
+import { BasicRolePlayingGraph } from './BasicRolePlayingGraph'
+import { CypherSystemGraph } from './CypherSystemGraph'
+import { D20SystemGraph } from './D20SystemGraph'
+import { GurpsGraph } from './GurpsGraph'
+import { InterlockGraph } from './InterlockGraph'
+import { OpenD6Graph } from './OpenD6Graph'
+import { SIFRPGraph } from './SIFRPGraph'
+import { StorytellerSystemGraph } from './StorytellerSystemGraph'
+
+interface Props {
+    /** The graph's entry in docs/grafici-interattivi. */
+    slug: string
+}
+
+const { slug } = Astro.props
+---
+
+{slug === 'basic-role-playing' && <BasicRolePlayingGraph client:only="react" />}
+{slug === 'cypher-system' && <CypherSystemGraph client:only="react" />}
+{slug === 'd20-system' && <D20SystemGraph client:only="react" />}
+{slug === 'gurps' && <GurpsGraph client:only="react" />}
+{slug === 'interlock' && <InterlockGraph client:only="react" />}
+{slug === 'opend6' && <OpenD6Graph client:only="react" />}
+{slug === 'sifrp' && <SIFRPGraph client:only="react" />}
+{slug === 'storyteller-system' && <StorytellerSystemGraph client:only="react" />}

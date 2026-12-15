@@ -1,0 +1,22 @@
+---
+/**
+ * An article: rendered Markdown, then anything the page adds after it.
+ *
+ * `sd-article` scopes the site's Markdown styles and is the selector JAAMD's
+ * client script enhances. The `after` slot sits outside it, so a component
+ * such as a graph keeps its own styles.
+ */
+interface Props {
+    /** Per-section variations of the Markdown styles, in global.css. */
+    section?: 'home' | 'page' | 'system' | 'graph' | 'game-design-101'
+}
+
+const { section = 'page' } = Astro.props
+---
+
+<article class="text-[1.0625rem] leading-[1.75] sm:text-[1.0625rem] sm:leading-[1.75] lg:text-[1.125rem] lg:leading-[1.75] xl:text-[1.1875rem] xl:leading-[1.75]">
+    <div class:list={['sd-article', `sd-${section}`]}>
+        <slot />
+    </div>
+    <slot name="after" />
+</article>
