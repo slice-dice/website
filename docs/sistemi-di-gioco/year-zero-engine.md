@@ -1,5 +1,6 @@
 ---
 title: "Year Zero Engine"
+description: "Year Zero Engine, il sistema di Alien e Forbidden Lands: pool di d6 per giochi sci-fi, horror e survival attenti alle risorse."
 order: 9
 ---
 
@@ -25,7 +26,7 @@ A dimostrazione però della versatilità generale del sistema, ricordiamo che YZ
 
 :::image
 
-![Illustrazione di David Palumbo](/images/sistemi-di-gioco/year-zero-engine-1.jpg 'Illustrazione di [David Palumbo')
+![Illustrazione di David Palumbo](./images/year-zero-engine-1.jpg 'Illustrazione di [David Palumbo')
 
 Illustrazione di [David Palumbo](https://it.pinterest.com/pin/10062799162863210/).
 :::
@@ -132,7 +133,7 @@ Sempre per fare qualche esempio, in <i>Alien RPG</i> gli oggetti iniziali tipici
 
 :::image
 
-![Illustrazione reperita su Pinterest](/images/sistemi-di-gioco/year-zero-engine-2.jpg 'Illustrazione reperita su Pinterest')
+![Illustrazione reperita su Pinterest](./images/year-zero-engine-2.jpg 'Illustrazione reperita su Pinterest')
 
 Illustrazione reperita su [Pinterest](https://it.pinterest.com/pin/852517404498827723/).
 :::
@@ -240,7 +241,7 @@ Quando un personaggio cede al panico (come scritto sopra, o per altri motivi sce
 
 :::image
 
-![Despair di Samael](/images/sistemi-di-gioco/year-zero-engine-3.jpg 'Despair di Samael')
+![Despair di Samael](./images/year-zero-engine-3.jpg 'Despair di Samael')
 
 <i>Despair</i> di [Samael](https://it.pinterest.com/pin/887701776550329311/).
 :::

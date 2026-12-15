@@ -1,6 +1,7 @@
 ---
 title: "Sfidare il giocatore"
-description: "In un certo senso, la natura della sfida suggerisce la natura della risposta del giocatore. I giochi migliori, però, consentono al giocatore di pensare in maniera creativa e usare azioni non convenzionali per affrontare le sfide. Allo stadio di definizione del concept del gioco, non è necessario definire precisamente quali sfide il giocatore dovrà affrontare, ma è bene avere un’idea di quali tipologie di sfide si vogliono nel proprio gioco."
+description: "Le sfide di un gioco suggeriscono le risposte del giocatore: come sceglierle lasciando spazio ad azioni creative e non convenzionali."
+excerpt: "In un certo senso, la natura della sfida suggerisce la natura della risposta del giocatore. I giochi migliori, però, consentono al giocatore di pensare in maniera creativa e usare azioni non convenzionali per affrontare le sfide. Allo stadio di definizione del concept del gioco, non è necessario definire precisamente quali sfide il giocatore dovrà affrontare, ma è bene avere un’idea di quali tipologie di sfide si vogliono nel proprio gioco."
 categories: ["dinamiche", "meccaniche"]
 order: 5
 ---
@@ -24,7 +25,7 @@ Ci sono sfide di logica che mettono alla prova l’abilità del giocatore di ass
 
 :::image{.rounded}
 
-![Scacchi](/images/game-design-101/5.jpg 'Scacchi')
+![Scacchi](./images/5.jpg 'Scacchi')
 :::
 
 Nella teoria dei giochi classica, ci sono due macro-classi di giochi: quelli ad informazione perfetta, in cui lo stato del gioco è completamente noto a tutti i giocatori in ogni momento, e quelli ad informazione imperfetta, in cui ogni giocatore conosce solo una frazione delle informazioni del gioco (e non tutti i giocatori devono conoscere necessariamente la stessa frazione di gioco). Ad esempio, gli scacchi sono un gioco ad informazione perfetta perché il giocatore è a conoscenza in ogni momento del posizionamento delle pedine sue e dell’avversario.\
@@ -42,7 +43,7 @@ L’esplorazione è un elemento chiave di molti giochi ed è spesso una ricompen
 E riguardo ai sistemi economici e ai conflitti?\
 Beh, ne parleremo un’altra volta.
 
-:::image{.rounded .author src="/images/game-design-101/ernest-adams.jpg" alt="Ernest Adams in un disegno di sarahbevan11" width="230" height="334"}
+:::image{.rounded .author src="./images/ernest-adams.jpg" alt="Ernest Adams in un disegno di sarahbevan11" width="230" height="334"}
 
 *Ernest Adams* in un disegno di sarahbevan11
 :::

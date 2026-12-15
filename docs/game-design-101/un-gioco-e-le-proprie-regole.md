@@ -1,6 +1,7 @@
 ---
 title: "Un gioco è le proprie regole"
-description: "Le meccaniche sono il cuore di ciò che un gioco è. Sono le interazioni e le relazioni che rimangono quando tutta la parte estetica, tecnologica e narrativa è strappata via. La parte fondamentale delle meccaniche sono le regole. Le regole definiscono le azioni, nonché le loro conseguenze e limitazioni. In altre parole, le regole rendono possibili tutte le meccaniche di gioco e delimitano la vera cosa che rende un gioco tale, cioè avere obiettivi precisi."
+description: "Le meccaniche sono il cuore di un gioco e le regole ne sono la base: definiscono azioni, conseguenze, limiti e obiettivi."
+excerpt: "Le meccaniche sono il cuore di ciò che un gioco è. Sono le interazioni e le relazioni che rimangono quando tutta la parte estetica, tecnologica e narrativa è strappata via. La parte fondamentale delle meccaniche sono le regole. Le regole definiscono le azioni, nonché le loro conseguenze e limitazioni. In altre parole, le regole rendono possibili tutte le meccaniche di gioco e delimitano la vera cosa che rende un gioco tale, cioè avere obiettivi precisi."
 categories: ["game design 101", "meccaniche", "regole"]
 order: 3
 ---
@@ -17,7 +18,7 @@ Dobbiamo procedere con cautela. La probabilità è piuttosto insidiosa – la ma
 
 :::image{.rounded}
 
-![Regole](/images/game-design-101/3.jpg 'Regole')
+![Regole](./images/3.jpg 'Regole')
 :::
 
 Alcune regole di base per capirci qualcosa.\

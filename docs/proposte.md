@@ -1,5 +1,6 @@
 ---
 title: "Proposte"
+description: "Proponi una nuova guida a un sistema di gioco o il miglioramento di una esistente: le linee guida per contribuire a Slice & Dice."
 ---
 
 # PROPOSTE

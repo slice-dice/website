@@ -1,5 +1,6 @@
 ---
 title: "Storyteller System"
+description: "Storyteller System, il sistema di Vampiri e del World of Darkness: pool di d10 contro una difficoltà e successi da sommare."
 order: 8
 ---
 
@@ -24,7 +25,7 @@ Lo Storyteller System è un sistema di gioco ideato nei primi anni ’90 dalla W
 
 :::image
 
-![Illustrazione di Stefan Koidl](/images/sistemi-di-gioco/storyteller-system-1.png 'Illustrazione di Stefan Koidl')
+![Illustrazione di Stefan Koidl](./images/storyteller-system-1.png 'Illustrazione di Stefan Koidl')
 
 Illustrazione di [Stefan Koidl](https://www.artstation.com/stefankoidl).
 :::
@@ -53,7 +54,7 @@ Le atmosfere di gioco sono, quasi sempre, parte integrante del sistema e per que
 
 :::image
 
-![Suckers di Cristi Balanescu](/images/sistemi-di-gioco/storyteller-system-2.png 'Suckers di Cristi Balanescu')
+![Suckers di Cristi Balanescu](./images/storyteller-system-2.png 'Suckers di Cristi Balanescu')
 
 *Suckers* di [Cristi Balanescu](https://www.artstation.com/cristibl).
 :::
@@ -125,7 +126,7 @@ D’altro canto, il sistema di combattimento è espressamente pensato per confer
 
 :::image
 
-![Grafico interattivo](/images/sistemi-di-gioco/storyteller-system-3.png 'Grafico interattivo')
+![Grafico interattivo](./images/storyteller-system-3.png 'Grafico interattivo')
 
 CLICCA [QUI](/grafici-interattivi/storyteller-system) PER IL GRAFICO INTERATTIVO
 :::
@@ -142,7 +143,7 @@ Dopo di che, il personaggio colpito ha l’opportunità di assorbire il danno, o
 
 :::image
 
-![Back Biter di Gabe Leonard](/images/sistemi-di-gioco/storyteller-system-4.jpg 'Back Biter di Gabe Leonard')
+![Back Biter di Gabe Leonard](./images/storyteller-system-4.jpg 'Back Biter di Gabe Leonard')
 
 *Back Biter* di [Gabe Leonard](https://twitter.com/gabeleonardart).
 :::

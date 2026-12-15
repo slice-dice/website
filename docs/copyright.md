@@ -1,5 +1,6 @@
 ---
 title: "Copyright"
+description: "Slice & Dice discute e promuove sistemi di gioco di ruolo ai sensi dell’art. 70 della legge sul diritto d’autore: crediti e utilizzo."
 ---
 
 # COPYRIGHT

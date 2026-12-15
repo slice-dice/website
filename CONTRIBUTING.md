@@ -70,24 +70,24 @@ Inserisci un'ancora prima di ogni sezione che hai elencato nell'indice: il testo
 
 ```markdown
 :::image
-![Descrizione dell'immagine](/images/sistemi-di-gioco/nome-immagine.jpg 'Titolo dell'immagine')
+![Descrizione dell'immagine](./images/nome-immagine.jpg 'Titolo dell'immagine')
 
 Testo della didascalia, eventualmente con un [link](/qualcosa).
 :::
 ```
 
-La prima riga è l'immagine, il paragrafo dopo (facoltativo) è la didascalia. Per un'immagine rotonda:
+La prima riga è l'immagine, il paragrafo dopo (facoltativo) è la didascalia. Le immagini stanno nella cartella `images` della sezione (ad esempio `docs/sistemi-di-gioco/images/`) e si richiamano con `./images/...`: il sito le converte e le ridimensiona da sé. Per un'immagine rotonda:
 
 ```markdown
 :::image{.rounded}
-![Descrizione](/images/nome-immagine.jpg 'Titolo')
+![Descrizione](./images/nome-immagine.jpg 'Titolo')
 :::
 ```
 
 Per il ritratto di un autore, con dimensioni fisse:
 
 ```markdown
-:::image{.rounded .author src="/images/game-design-101/nome-autore.jpg" alt="Nome Autore" width="300" height="300"}
+:::image{.rounded .author src="./images/nome-autore.jpg" alt="Nome Autore" width="300" height="300"}
 _Nome Autore_ in un disegno di...
 :::
 ```
@@ -175,6 +175,7 @@ Posiziona questi link alla fine del documento.
 ```markdown
 ---
 title: 'Nome del Sistema'
+description: 'Una frase sul sistema, per i risultati di ricerca e le anteprime dei link: al massimo 155 caratteri.'
 order: 10
 ---
 
@@ -196,7 +197,7 @@ Questo sistema di gioco è stato creato per... ecc.
 :::
 
 :::image
-![Illustrazione](/images/sistemi-di-gioco/nome-immagine.jpg 'Titolo')
+![Illustrazione](./images/nome-immagine.jpg 'Titolo')
 
 Descrizione dell'immagine e crediti.
 :::
@@ -210,4 +211,4 @@ Descrizione dell'immagine e crediti.
 ::shopping-tips[Acquista su [Amazon](https://amazon.it/link) (ITA)]
 ```
 
-Salva il file con l'estensione `.md` nella cartella della sezione (ad esempio `docs/sistemi-di-gioco/`), con il nome del sistema in formato URL-friendly (tutto minuscolo, trattini invece di spazi): il nome del file è l'indirizzo della pagina. Nell'intestazione, `title` è il nome nei menu e `order` la posizione.
+Salva il file con l'estensione `.md` nella cartella della sezione (ad esempio `docs/sistemi-di-gioco/`), con il nome del sistema in formato URL-friendly (tutto minuscolo, trattini invece di spazi): il nome del file è l'indirizzo della pagina. Nell'intestazione, `title` è il nome nei menu, `description` la frase mostrata da Google e nelle anteprime dei link, `order` la posizione. Gli articoli di Game Design 101 hanno anche `categories` ed `excerpt`, l'estratto mostrato nelle pagine di categoria.

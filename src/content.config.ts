@@ -30,6 +30,8 @@ const gameDesign101 = defineCollection({
     loader: glob({ base: './docs/game-design-101', pattern: '*.md' }),
     schema: sectionSchema.extend({
         categories: z.array(z.string()).default([]),
+        /** The opening shown in the category pages; `description` is the short one, for search results. */
+        excerpt: z.string(),
     }),
 })
 

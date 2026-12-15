@@ -1,5 +1,6 @@
 ---
 title: "Contatti"
+description: "Scrivi alla redazione di Slice & Dice per domande, chiarimenti o segnalazioni, e usa liberamente i banner del sito."
 ---
 
 # CONTATTI

@@ -30,11 +30,22 @@ interface Props {
 }
 
 const { category, articles } = Astro.props
+const title = `Categoria: ${category}`
+const description = `Gli articoli di Game Design 101 sulla categoria «${category}».`
 const miniArticleClass =
     'm-0 mb-6 p-0 text-[1.0625rem] leading-[1.75] sm:mb-12 lg:mb-16 lg:text-[1.125rem] lg:leading-[1.75] xl:mb-20 xl:text-[1.1875rem] xl:leading-[1.75]'
 ---
 
-<Base title={`Categoria: ${category}`}>
+<!-- Lists of links only: kept out of search results, while the articles they link stay in. -->
+<Base
+    title={title}
+    description={description}
+    noindex
+    breadcrumbs={[
+        { name: 'Game Design 101', path: '/game-design-101' },
+        { name: title, path: `/game-design-101/category/${category}` },
+    ]}
+>
     <Main>
         <div class="mb-4 sm:mb-5 md:mb-6 lg:mb-7 xl:mb-8">
             <h1 class="text-[1.125rem] leading-[1.4] font-bold text-[#CC4A49] sm:text-[1.25rem] sm:leading-[1.4] lg:text-[1.375rem] lg:leading-[1.4] xl:text-[1.5rem] xl:leading-[1.4]">
@@ -44,7 +55,7 @@ const miniArticleClass =
         <div>
             {articles.map((article) => {
                 const href = `/game-design-101/${article.id}`
-                const paragraphs = (article.data.description ?? '').split('\n')
+                const paragraphs = article.data.excerpt.split('\n')
 
                 return (
                     <article class={miniArticleClass}>

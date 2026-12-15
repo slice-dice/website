@@ -1,6 +1,7 @@
 ---
 title: "Un gioco equo"
-description: "Un altro tipo di asimmetria è insita nell’offrire obiettivi diversi a giocatori diversi. Questo può aggiungere complessità ed intrigo al gioco. Puoi offrire condizioni di vittoria asimmetriche quando gli avversari sono uguali in tutto il resto o puoi combinare obiettivi asimmetrici con situazioni iniziali pure asimmetriche, se proprio vuoi affrontare una vera sfida di bilanciamento."
+description: "Asimmetria e bilanciamento: come dare ai giocatori obiettivi e condizioni di partenza diversi senza rendere il gioco iniquo."
+excerpt: "Un altro tipo di asimmetria è insita nell’offrire obiettivi diversi a giocatori diversi. Questo può aggiungere complessità ed intrigo al gioco. Puoi offrire condizioni di vittoria asimmetriche quando gli avversari sono uguali in tutto il resto o puoi combinare obiettivi asimmetrici con situazioni iniziali pure asimmetriche, se proprio vuoi affrontare una vera sfida di bilanciamento."
 categories: ["bilanciamento", "conflitto", "dinamiche"]
 order: 10
 ---
@@ -25,7 +26,7 @@ Adams evidenzia anche che **si possono incorporare elementi di casualità per ri
 
 :::image{.rounded}
 
-![Go](/images/game-design-101/10.jpg 'Go')
+![Go](./images/10.jpg 'Go')
 :::
 
 ##### B) Giochi asimmetrici
@@ -54,7 +55,7 @@ Altre tecniche di bilanciamento includono aggiungere un elemento di casualità, 
 
 :::image{.rounded}
 
-![Bilancia](/images/game-design-101/10-1.jpg 'Bilancia')
+![Bilancia](./images/10-1.jpg 'Bilancia')
 :::
 
 Dopo tutto, questa è una competizione e qualcuno deve essere in grado di vincere, alla fine di tutto. Naturalmente, nelle ultime fasi del gioco, la bilancia penderà da una parte, e quando succede, lasciate che penda in maniera significativa. Non c’è nulla di più soddisfacente di una vittoria schiacciante. Fa sentire bene il vincitore e fornisce una rapida, misericordiosa sconfitta al perdente.\

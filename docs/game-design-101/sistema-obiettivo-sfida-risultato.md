@@ -1,6 +1,7 @@
 ---
 title: "Sistema: obiettivo - sfida - risultato"
-description: "Tutti i giochi condividono la stessa identica struttura? Ovviamente no.\n Un gioco di carte ha un formato molto diverso da un gioco da tavolo; un gioco d’azione in 3D non è certo la stessa cosa di un trivia. Tuttavia, ci deve pur essere qualcosa che condividono affinché li si possa chiaramente riconoscere tutti quanti come giochi."
+description: "Obiettivo, sfida, risultato: la struttura che tutti i giochi condividono, dai giochi di carte ai videogiochi d’azione."
+excerpt: "Tutti i giochi condividono la stessa identica struttura? Ovviamente no.\n Un gioco di carte ha un formato molto diverso da un gioco da tavolo; un gioco d’azione in 3D non è certo la stessa cosa di un trivia. Tuttavia, ci deve pur essere qualcosa che condividono affinché li si possa chiaramente riconoscere tutti quanti come giochi."
 categories: ["conflitto", "game design 101", "narrazione"]
 order: 2
 ---
@@ -26,7 +27,7 @@ Per esempio, Suits descrive così il gioco del golf:
 
 :::image{.rounded}
 
-![Golf](/images/game-design-101/2.png 'Golf')
+![Golf](./images/2.png 'Golf')
 :::
 
 In linea di massima, tutti i giochi sono composti da obiettivi, procedure, regole, risorse, conflitti e risultati.\

@@ -4,5 +4,11 @@ import heroImage from '@/assets/images/hero.png'
 ---
 
 <div class="mt-px">
-    <Image src={heroImage} alt="Slice & Dice Hero" class="m-0 h-auto w-full align-top" loading="eager" />
+    <Image
+        src={heroImage}
+        alt="Slice & Dice"
+        class="m-0 h-auto w-full align-top"
+        loading="eager"
+        fetchpriority="high"
+    />
 </div>

@@ -1,5 +1,6 @@
 ---
-title: "Faq"
+title: "FAQ"
+description: "Cos’è un sistema di gioco, a cosa serve e perché i dadi non fanno accadere cose a caso: le domande più frequenti sui sistemi per il play by chat."
 ---
 
 # F.A.Q.

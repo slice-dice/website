@@ -19,11 +19,17 @@ interface Props {
 
 const { system } = Astro.props
 const { title } = system.data
-const description = system.data.description ?? `Pagina dedicata al sistema di gioco ${title}`
+const description =
+    system.data.description ?? `Come funziona ${title}: le regole del sistema di gioco, spiegate per il play by chat.`
 const { Content } = await render(system)
 ---
 
-<Base title={title} description={description}>
+<Base
+    title={title}
+    description={description}
+    type="article"
+    breadcrumbs={[{ name: title, path: `/sistemi-di-gioco/${system.id}` }]}
+>
     <Main>
         <Article section="system">
             <Content />

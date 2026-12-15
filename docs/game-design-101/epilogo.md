@@ -1,6 +1,7 @@
 ---
 title: "Epilogo: il paradosso del mucchio"
-description: "Il gameplay non è una singola entità, ma una combinazione di molti elementi, una sinergia che emerge dall’inclusione di certi fattori."
+description: "Il gameplay non è una singola entità ma la sinergia di molti elementi: il paradosso del mucchio applicato al game design."
+excerpt: "Il gameplay non è una singola entità, ma una combinazione di molti elementi, una sinergia che emerge dall’inclusione di certi fattori."
 categories: ["game design 101"]
 order: 14
 ---
@@ -28,10 +29,10 @@ Non possiamo neanche stabilire con certezza quali elementi siano necessari e qua
 
 :::image{.rounded}
 
-![Sabbia](/images/game-design-101/14.png 'Sabbia')
+![Sabbia](./images/14.png 'Sabbia')
 :::
 
-:::image{.rounded .author src="/images/game-design-101/ernest-adams.jpg" alt="Ernest Adams in un disegno di sarahbevan11" width="230" height="334"}
+:::image{.rounded .author src="./images/ernest-adams.jpg" alt="Ernest Adams in un disegno di sarahbevan11" width="230" height="334"}
 
 *Ernest Adams* in un disegno di sarahbevan11
 :::

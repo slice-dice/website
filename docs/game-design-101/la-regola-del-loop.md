@@ -1,6 +1,7 @@
 ---
 title: "La regola del loop"
-description: "Ad un certo punto arriverà il momento di mettere alla prova la tua idea di gioco. Ma che succede se la tua visione di gioco richiede mesi di programmazione e lavoro grafico prima che possiate anche solo essere in grado di provarlo? In questo caso, hai bisogno di arrivare a questo punto con cautela"
+description: "Come mettere alla prova un’idea di gioco prima che sia finita, senza aspettare mesi di sviluppo: prototipi, playtest e revisioni."
+excerpt: "Ad un certo punto arriverà il momento di mettere alla prova la tua idea di gioco. Ma che succede se la tua visione di gioco richiede mesi di programmazione e lavoro grafico prima che possiate anche solo essere in grado di provarlo? In questo caso, hai bisogno di arrivare a questo punto con cautela"
 categories: ["playtesting"]
 order: 12
 ---
@@ -21,7 +22,7 @@ Potresti chiederti quanti giri di collaudo siano necessari prima che il gioco si
 
 :::image{.rounded}
 
-![Loop](/images/game-design-101/12.png 'Loop')
+![Loop](./images/12.png 'Loop')
 :::
 
 Ci sono vari modi per testare il gioco (focus group con i potenziali giocatori e test di funzionalità generale ad esempio) ma la parte più importante è la fase in cui i giocatori provano a giocare e verificano se l’esperienza è quella che si aspettavano.\

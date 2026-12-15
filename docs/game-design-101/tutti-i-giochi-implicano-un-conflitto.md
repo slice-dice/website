@@ -1,6 +1,7 @@
 ---
 title: "Tutti i giochi implicano un conflitto"
-description: "Il conflitto è un elemento intrinseco di ogni gioco. Al di fuori di un gioco, il conflitto può essere qualcosa di distruttivo, ma nei giochi assistiamo al meraviglioso paradosso di un conflitto simulato che genera gioco significativo."
+description: "Il conflitto è intrinseco a ogni gioco: il paradosso di uno scontro simulato che genera un gioco significativo."
+excerpt: "Il conflitto è un elemento intrinseco di ogni gioco. Al di fuori di un gioco, il conflitto può essere qualcosa di distruttivo, ma nei giochi assistiamo al meraviglioso paradosso di un conflitto simulato che genera gioco significativo."
 categories: ["conflitto", "dinamiche"]
 order: 6
 ---
@@ -20,7 +21,7 @@ La competizione si verifica quando i giocatori lottano l’uno contro l’altro 
 
 :::image{.rounded}
 
-![Monaci Shinto che giocano a Go](/images/game-design-101/6.jpg 'Monaci Shinto che giocano a Go')
+![Monaci Shinto che giocano a Go](./images/6.jpg 'Monaci Shinto che giocano a Go')
 
 Monaci Shinto che giocano a Go
 :::
@@ -51,7 +52,7 @@ In che modo i giochi sono cooperativi? Giocare significa adeguare il proprio com
 All’interno del cerchio magico costruito per il gioco, all’interno dell’arena delimitata dalle regole, si svolge un conflitto. I giocatori cooperativamente formano lo spazio di gioco al fine di creare una competizione finalizzata al loro divertimento. Il conflitto diventa allora come un duello fra attori di una sceneggiata: è un elaborato artifizio in cui ci si può divertire proprio grazie alla sua artificiosità.\
 Nei giochi c’è del conflitto genuino, ma solo all’interno di una **cornice di ampia cooperazione fra giocatori**.
 
-:::image{.rounded .author src="/images/game-design-101/ernest-adams.jpg" alt="Ernest Adams in un disegno di sarahbevan11" width="230" height="334"}
+:::image{.rounded .author src="./images/ernest-adams.jpg" alt="Ernest Adams in un disegno di sarahbevan11" width="230" height="334"}
 
 *Ernest Adams* in un disegno di sarahbevan11
 :::

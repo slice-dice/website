@@ -1,5 +1,6 @@
 ---
 title: "d20 system"
+description: "Il d20 System di D&D 3.5, con licenza OGL: combattimento ricco, tanto materiale e avanzamento di livello per avventure epiche."
 order: 3
 ---
 
@@ -129,7 +130,7 @@ Ogni abilità va usata solo in determinate circostanze indicate dal manuale, e g
 
 :::image
 
-![Grafico interattivo](/images/sistemi-di-gioco/d20-system-1.png 'Grafico interattivo')
+![Grafico interattivo](./images/d20-system-1.png 'Grafico interattivo')
 
 CLICCA [QUI](/grafici-interattivi/d20-system) PER IL GRAFICO INTERATTIVO
 :::
@@ -153,7 +154,7 @@ Per aiutare i giocatori a visualizzare un combattimento si usa una **griglia di 
 
 :::image
 
-![D&D Starter Set – Lost Mine of Phandelver](/images/sistemi-di-gioco/d20-system-2.jpg 'D&D Starter Set – Lost Mine of Phandelver')
+![D&D Starter Set – Lost Mine of Phandelver](./images/d20-system-2.jpg 'D&D Starter Set – Lost Mine of Phandelver')
 
 D&D Starter Set – Lost Mine of Phandelver
 :::
