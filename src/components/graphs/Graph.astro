@@ -10,6 +10,7 @@
 import { BasicRolePlayingGraph } from './BasicRolePlayingGraph'
 import { CypherSystemGraph } from './CypherSystemGraph'
 import { D20SystemGraph } from './D20SystemGraph'
+import GraphLoading from './GraphLoading.astro'
 import { GurpsGraph } from './GurpsGraph'
 import { InterlockGraph } from './InterlockGraph'
 import { OpenD6Graph } from './OpenD6Graph'
@@ -24,11 +25,43 @@ interface Props {
 const { slug } = Astro.props
 ---
 
-{slug === 'basic-role-playing' && <BasicRolePlayingGraph client:only="react" />}
-{slug === 'cypher-system' && <CypherSystemGraph client:only="react" />}
-{slug === 'd20-system' && <D20SystemGraph client:only="react" />}
-{slug === 'gurps' && <GurpsGraph client:only="react" />}
-{slug === 'interlock' && <InterlockGraph client:only="react" />}
-{slug === 'opend6' && <OpenD6Graph client:only="react" />}
-{slug === 'sifrp' && <SIFRPGraph client:only="react" />}
-{slug === 'storyteller-system' && <StorytellerSystemGraph client:only="react" />}
+{slug === 'basic-role-playing' && (
+    <BasicRolePlayingGraph client:only="react">
+        <GraphLoading slot="fallback" />
+    </BasicRolePlayingGraph>
+)}
+{slug === 'cypher-system' && (
+    <CypherSystemGraph client:only="react">
+        <GraphLoading slot="fallback" />
+    </CypherSystemGraph>
+)}
+{slug === 'd20-system' && (
+    <D20SystemGraph client:only="react">
+        <GraphLoading slot="fallback" />
+    </D20SystemGraph>
+)}
+{slug === 'gurps' && (
+    <GurpsGraph client:only="react">
+        <GraphLoading slot="fallback" />
+    </GurpsGraph>
+)}
+{slug === 'interlock' && (
+    <InterlockGraph client:only="react">
+        <GraphLoading slot="fallback" />
+    </InterlockGraph>
+)}
+{slug === 'opend6' && (
+    <OpenD6Graph client:only="react">
+        <GraphLoading slot="fallback" />
+    </OpenD6Graph>
+)}
+{slug === 'sifrp' && (
+    <SIFRPGraph client:only="react">
+        <GraphLoading slot="fallback" />
+    </SIFRPGraph>
+)}
+{slug === 'storyteller-system' && (
+    <StorytellerSystemGraph client:only="react">
+        <GraphLoading slot="fallback" />
+    </StorytellerSystemGraph>
+)}

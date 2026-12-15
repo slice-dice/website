@@ -3,6 +3,6 @@ import { Image } from 'astro:assets'
 import heroImage from '@/assets/images/hero.png'
 ---
 
-<div class="mt-px">
+<div transition:name="site-hero" class="mt-px">
     <Image src={heroImage} alt="Slice & Dice Hero" class="m-0 h-auto w-full align-top" loading="eager" />
 </div>

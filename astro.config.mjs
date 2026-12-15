@@ -16,6 +16,11 @@ export default defineConfig({
     trailingSlash: 'never',
     build: { format: 'directory' },
 
+    // Every link is prefetched on hover, the default with the ClientRouter.
+    prefetch: {
+        prefetchAll: true,
+    },
+
     markdown: {
         // Smart punctuation stays off: the content was written for straight quotes and apostrophes.
         processor: satteri({

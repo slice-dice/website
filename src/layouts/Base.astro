@@ -1,5 +1,6 @@
 ---
 import { Font } from 'astro:assets'
+import { ClientRouter } from 'astro:transitions'
 import Footer from '@/components/Footer.astro'
 import Header from '@/components/Header.astro'
 import Hero from '@/components/Hero.astro'
@@ -41,6 +42,7 @@ const socialImage = new URL('/banner.png', Astro.site)
         <Font cssVariable="--font-barlow" preload />
         <link rel="icon" href="/favicon.ico" />
         <link rel="sitemap" href="/sitemap-index.xml" />
+        <ClientRouter />
 
         <!-- Default metadata; a layout of the blog (JAAB) replaces it through this slot. -->
         <slot name="head">

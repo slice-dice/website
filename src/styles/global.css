@@ -231,6 +231,15 @@ article blockquote p {
         }
     }
 
+    /* In place of a graph until it mounts; heights close to the graphs' own. */
+    .sd-graph-loading {
+        @apply flex h-155 flex-col items-center justify-center gap-4 rounded-lg bg-gray-50 text-sm text-gray-500 sm:h-150;
+    }
+
+    .sd-graph-loading-spinner {
+        @apply size-8 animate-spin rounded-full border-4 border-[#CC4A49]/25 border-t-[#CC4A49] motion-reduce:animate-none;
+    }
+
     /* Per-section variations. */
     .sd-home p {
         @apply text-[120%];
