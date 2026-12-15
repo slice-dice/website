@@ -1,5 +1,6 @@
 ---
 title: "SIFRP"
+description: "SIFRP, il gioco di ruolo di A Song of Ice and Fire: pool di d6, creazione della casata, battaglie campali e conflitti sociali."
 order: 7
 ---
 

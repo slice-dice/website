@@ -1,5 +1,6 @@
 ---
 title: "OpenD6"
+description: "OpenD6, il d6 System: manciate di dadi a sei facce, personaggi molto personalizzabili e regole versatili per ogni ambientazione."
 order: 6
 ---
 

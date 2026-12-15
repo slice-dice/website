@@ -19,12 +19,16 @@ interface Props {
 }
 
 const { graph } = Astro.props
-const { title } = graph.data
-const description = graph.data.description ?? `Pagina dedicata al grafico interattivo per ${title}`
+const { title: system } = graph.data
+// The game system's page has the plain name: this one says what it adds.
+const title = `Grafico delle probabilità di ${system}`
+const description =
+    graph.data.description ??
+    `Simula i tiri di ${system} e guarda nel grafico interattivo come si distribuiscono i risultati.`
 const { Content } = await render(graph)
 ---
 
-<Base title={title} description={description}>
+<Base title={title} description={description} breadcrumbs={[{ name: title, path: `/grafici-interattivi/${graph.id}` }]}>
     <Main>
         <Article section="graph">
             <Content />

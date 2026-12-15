@@ -1,6 +1,7 @@
 ---
 title: "Giochi di ruolo"
-description: "I giochi di ruolo hanno sicuramente tutta la bardatura di un gioco in senso stretto. Un gioco di ruolo da tavolo solitamente coinvolge dadi, manuali ed un discreto quantitativo di gioco strategico. I giochi da tavolo incorporano chiaramente tutti gli elementi che compongono un gioco, tranne uno: un risultato quantificabile. "
+description: "I giochi di ruolo hanno tutti gli elementi di un gioco tranne uno, un risultato quantificabile: cosa li distingue dagli altri giochi."
+excerpt: "I giochi di ruolo hanno sicuramente tutta la bardatura di un gioco in senso stretto. Un gioco di ruolo da tavolo solitamente coinvolge dadi, manuali ed un discreto quantitativo di gioco strategico. I giochi da tavolo incorporano chiaramente tutti gli elementi che compongono un gioco, tranne uno: un risultato quantificabile. "
 categories: ["gioco di ruolo"]
 order: 13
 ---

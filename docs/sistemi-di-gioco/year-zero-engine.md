@@ -1,5 +1,6 @@
 ---
 title: "Year Zero Engine"
+description: "Year Zero Engine, il sistema di Alien e Forbidden Lands: pool di d6 per giochi sci-fi, horror e survival attenti alle risorse."
 order: 9
 ---
 

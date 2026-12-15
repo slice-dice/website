@@ -1,6 +1,7 @@
 ---
 title: "La regola del loop"
-description: "Ad un certo punto arriverà il momento di mettere alla prova la tua idea di gioco. Ma che succede se la tua visione di gioco richiede mesi di programmazione e lavoro grafico prima che possiate anche solo essere in grado di provarlo? In questo caso, hai bisogno di arrivare a questo punto con cautela"
+description: "Come mettere alla prova un’idea di gioco prima che sia finita, senza aspettare mesi di sviluppo: prototipi, playtest e revisioni."
+excerpt: "Ad un certo punto arriverà il momento di mettere alla prova la tua idea di gioco. Ma che succede se la tua visione di gioco richiede mesi di programmazione e lavoro grafico prima che possiate anche solo essere in grado di provarlo? In questo caso, hai bisogno di arrivare a questo punto con cautela"
 categories: ["playtesting"]
 order: 12
 ---

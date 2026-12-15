@@ -1,5 +1,6 @@
 ---
 title: "d20 system"
+description: "Il d20 System di D&D 3.5, con licenza OGL: combattimento ricco, tanto materiale e avanzamento di livello per avventure epiche."
 order: 3
 ---
 

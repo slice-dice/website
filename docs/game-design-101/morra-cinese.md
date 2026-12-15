@@ -1,6 +1,7 @@
 ---
 title: "Morra cinese"
-description: "L’esempio più iconico di tutto ciò è morra cinese (che forse conosci anche come Sasso Carta Forbice), dove nessuno degli elementi predomina, perché ce n’è sempre uno che può sconfiggerlo. È quindi un semplice modo per assicurarsi che ogni elemento di gioco abbia sia forze che debolezze."
+description: "Morra cinese come modello di bilanciamento: nessun elemento predomina, perché ognuno ha una forza e una debolezza."
+excerpt: "L’esempio più iconico di tutto ciò è morra cinese (che forse conosci anche come Sasso Carta Forbice), dove nessuno degli elementi predomina, perché ce n’è sempre uno che può sconfiggerlo. È quindi un semplice modo per assicurarsi che ogni elemento di gioco abbia sia forze che debolezze."
 categories: ["bilanciamento", "conflitto", "dinamiche"]
 order: 9
 ---

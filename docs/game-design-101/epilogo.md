@@ -1,6 +1,7 @@
 ---
 title: "Epilogo: il paradosso del mucchio"
-description: "Il gameplay non è una singola entità, ma una combinazione di molti elementi, una sinergia che emerge dall’inclusione di certi fattori."
+description: "Il gameplay non è una singola entità ma la sinergia di molti elementi: il paradosso del mucchio applicato al game design."
+excerpt: "Il gameplay non è una singola entità, ma una combinazione di molti elementi, una sinergia che emerge dall’inclusione di certi fattori."
 categories: ["game design 101"]
 order: 14
 ---

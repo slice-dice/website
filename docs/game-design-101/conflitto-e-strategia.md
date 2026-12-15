@@ -1,6 +1,7 @@
 ---
 title: "Conflitto e strategia"
-description: "Il conflitto richiede che il gioco abbia una componente quanto meno tattica e spesso anche una strategica, oppure entrambe.\n La strategia è l’atto mentale della pianificazione: avvantaggiarsi della propria situazione e delle proprie risorse, anticipare le mosse dell’avversario, conoscere e minimizzare le proprie debolezze. Una sfida di tipo strategico è quella in cui un giocatore deve guardare il gioco attentamente e stabilire un piano d’azione."
+description: "Tattica e strategia: perché il conflitto chiede ai giocatori di pianificare, anticipare le mosse dell’avversario e sfruttare le proprie risorse."
+excerpt: "Il conflitto richiede che il gioco abbia una componente quanto meno tattica e spesso anche una strategica, oppure entrambe.\n La strategia è l’atto mentale della pianificazione: avvantaggiarsi della propria situazione e delle proprie risorse, anticipare le mosse dell’avversario, conoscere e minimizzare le proprie debolezze. Una sfida di tipo strategico è quella in cui un giocatore deve guardare il gioco attentamente e stabilire un piano d’azione."
 categories: ["conflitto", "dinamiche"]
 order: 7
 ---

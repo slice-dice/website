@@ -26,9 +26,10 @@ interface Props {
 
 const { page } = Astro.props
 const { Content } = await render(page)
+const title = page.data.title ?? page.id
 ---
 
-<Base title={page.data.title} description={page.data.description}>
+<Base title={title} description={page.data.description} breadcrumbs={[{ name: title, path: `/${page.id}` }]}>
     <Main>
         <Article>
             <Content />

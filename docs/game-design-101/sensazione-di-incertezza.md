@@ -1,6 +1,7 @@
 ---
 title: "Sensazione di incertezza"
-description: "Pensateci un attimo: se sapessi chi vincerà il gioco prima ancora che inizi, perché perdere tempo a giocare? C’è una ragione se lo sport è mostrato in tv quasi sempre in tempo reale: privato del dramma dell’incertezza del risultato, si fa fatica a mantenere alto l’interesse dello spettatore.\n Un modo per comprendere perché i giochi abbiano bisogno di incertezza è che se il risultato di un gioco è predeterminato, l’esperienza di gioco diventa priva di significato."
+description: "Perché un gioco ha bisogno di incertezza: se il risultato è già scritto prima di iniziare, l’esperienza di gioco perde significato."
+excerpt: "Pensateci un attimo: se sapessi chi vincerà il gioco prima ancora che inizi, perché perdere tempo a giocare? C’è una ragione se lo sport è mostrato in tv quasi sempre in tempo reale: privato del dramma dell’incertezza del risultato, si fa fatica a mantenere alto l’interesse dello spettatore.\n Un modo per comprendere perché i giochi abbiano bisogno di incertezza è che se il risultato di un gioco è predeterminato, l’esperienza di gioco diventa priva di significato."
 categories: ["dinamiche", "meccaniche", "scelte"]
 order: 4
 ---

@@ -1,5 +1,6 @@
 ---
 title: "Basic Role Playing"
+description: "Basic Role Playing, il d100 de Il richiamo di Cthulhu: un sistema semplice e versatile, ideale per giochi moderni, storici e urban fantasy."
 order: 1
 ---
 

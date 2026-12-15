@@ -56,7 +56,12 @@ export default defineConfig({
             labels: { toc: 'Indice' },
         }),
         react(),
-        sitemap(),
+        sitemap({
+            // Game Design 101's categories are kept out of search results.
+            filter: (page) => {
+                return !page.includes('/game-design-101/category/')
+            },
+        }),
     ],
 
     vite: {

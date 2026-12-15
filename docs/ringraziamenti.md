@@ -1,5 +1,6 @@
 ---
 title: "Ringraziamenti"
+description: "Il grazie di Slice & Dice a chi ha contribuito al progetto con competenze, tempo ed energie."
 ---
 
 # RINGRAZIAMENTI

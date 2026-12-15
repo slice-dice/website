@@ -1,6 +1,7 @@
 ---
 title: "Sfidare il giocatore"
-description: "In un certo senso, la natura della sfida suggerisce la natura della risposta del giocatore. I giochi migliori, però, consentono al giocatore di pensare in maniera creativa e usare azioni non convenzionali per affrontare le sfide. Allo stadio di definizione del concept del gioco, non è necessario definire precisamente quali sfide il giocatore dovrà affrontare, ma è bene avere un’idea di quali tipologie di sfide si vogliono nel proprio gioco."
+description: "Le sfide di un gioco suggeriscono le risposte del giocatore: come sceglierle lasciando spazio ad azioni creative e non convenzionali."
+excerpt: "In un certo senso, la natura della sfida suggerisce la natura della risposta del giocatore. I giochi migliori, però, consentono al giocatore di pensare in maniera creativa e usare azioni non convenzionali per affrontare le sfide. Allo stadio di definizione del concept del gioco, non è necessario definire precisamente quali sfide il giocatore dovrà affrontare, ma è bene avere un’idea di quali tipologie di sfide si vogliono nel proprio gioco."
 categories: ["dinamiche", "meccaniche"]
 order: 5
 ---

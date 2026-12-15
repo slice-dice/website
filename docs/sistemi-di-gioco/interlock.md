@@ -1,5 +1,6 @@
 ---
 title: "Interlock"
+description: "Interlock, il sistema di Cyberpunk 2020: caratteristica più abilità più 1d10, personaggi semplici da creare e combattimenti rapidi."
 order: 5
 ---
 

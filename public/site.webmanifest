@@ -1,0 +1,14 @@
+{
+    "name": "Slice & Dice",
+    "short_name": "Slice & Dice",
+    "description": "Regole e sistemi per il tuo gioco di ruolo",
+    "lang": "it",
+    "start_url": "/",
+    "display": "browser",
+    "background_color": "#1e1e1e",
+    "theme_color": "#1e1e1e",
+    "icons": [
+        { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+        { "src": "/icon-256.png", "sizes": "256x256", "type": "image/png" }
+    ]
+}

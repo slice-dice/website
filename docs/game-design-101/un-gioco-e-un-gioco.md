@@ -1,6 +1,7 @@
 ---
 title: "Un gioco è un gioco"
-description: "Il game design è l’atto di decidere quello che un gioco dovrebbe essere. Le decisioni che riguardano la narrazione sono uno degli aspetti del game design, ma ce ne sono molti, molti altri. Le decisioni che riguardano le regole, l’aspetto, il passo narrativo, l’assunzione di rischi, le ricompense e le punizioni, nonché tutto il resto di quello che il giocatore può esperire, sono responsabilità del game designer."
+description: "Cos’è il game design: decidere cosa sarà un gioco, dalle regole al ritmo, dai rischi alle ricompense, ben oltre la narrazione."
+excerpt: "Il game design è l’atto di decidere quello che un gioco dovrebbe essere. Le decisioni che riguardano la narrazione sono uno degli aspetti del game design, ma ce ne sono molti, molti altri. Le decisioni che riguardano le regole, l’aspetto, il passo narrativo, l’assunzione di rischi, le ricompense e le punizioni, nonché tutto il resto di quello che il giocatore può esperire, sono responsabilità del game designer."
 categories: ["game design 101", "meccaniche", "narrazione"]
 order: 1
 ---

@@ -15,7 +15,11 @@ const { Content } = await render(introduction)
 const articles = await getSortedEntries('gameDesign101')
 ---
 
-<Base title={introduction.data.title} description={introduction.data.description}>
+<Base
+    title={introduction.data.title}
+    description={introduction.data.description}
+    breadcrumbs={[{ name: 'Game Design 101', path: '/game-design-101' }]}
+>
     <Main>
         <Article>
             <Content />

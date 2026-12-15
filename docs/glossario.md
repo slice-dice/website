@@ -1,5 +1,6 @@
 ---
 title: "Glossario"
+description: "I termini più usati nei sistemi di gioco di ruolo, dal cap alla classe difficoltà, dal powerbuilding al PvP, spiegati in breve."
 ---
 
 # Glossario

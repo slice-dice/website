@@ -175,6 +175,7 @@ Posiziona questi link alla fine del documento.
 ```markdown
 ---
 title: 'Nome del Sistema'
+description: 'Una frase sul sistema, per i risultati di ricerca e le anteprime dei link: al massimo 155 caratteri.'
 order: 10
 ---
 
@@ -210,4 +211,4 @@ Descrizione dell'immagine e crediti.
 ::shopping-tips[Acquista su [Amazon](https://amazon.it/link) (ITA)]
 ```
 
-Salva il file con l'estensione `.md` nella cartella della sezione (ad esempio `docs/sistemi-di-gioco/`), con il nome del sistema in formato URL-friendly (tutto minuscolo, trattini invece di spazi): il nome del file è l'indirizzo della pagina. Nell'intestazione, `title` è il nome nei menu e `order` la posizione.
+Salva il file con l'estensione `.md` nella cartella della sezione (ad esempio `docs/sistemi-di-gioco/`), con il nome del sistema in formato URL-friendly (tutto minuscolo, trattini invece di spazi): il nome del file è l'indirizzo della pagina. Nell'intestazione, `title` è il nome nei menu, `description` la frase mostrata da Google e nelle anteprime dei link, `order` la posizione. Gli articoli di Game Design 101 hanno anche `categories` ed `excerpt`, l'estratto mostrato nelle pagine di categoria.

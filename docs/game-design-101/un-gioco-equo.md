@@ -1,6 +1,7 @@
 ---
 title: "Un gioco equo"
-description: "Un altro tipo di asimmetria è insita nell’offrire obiettivi diversi a giocatori diversi. Questo può aggiungere complessità ed intrigo al gioco. Puoi offrire condizioni di vittoria asimmetriche quando gli avversari sono uguali in tutto il resto o puoi combinare obiettivi asimmetrici con situazioni iniziali pure asimmetriche, se proprio vuoi affrontare una vera sfida di bilanciamento."
+description: "Asimmetria e bilanciamento: come dare ai giocatori obiettivi e condizioni di partenza diversi senza rendere il gioco iniquo."
+excerpt: "Un altro tipo di asimmetria è insita nell’offrire obiettivi diversi a giocatori diversi. Questo può aggiungere complessità ed intrigo al gioco. Puoi offrire condizioni di vittoria asimmetriche quando gli avversari sono uguali in tutto il resto o puoi combinare obiettivi asimmetrici con situazioni iniziali pure asimmetriche, se proprio vuoi affrontare una vera sfida di bilanciamento."
 categories: ["bilanciamento", "conflitto", "dinamiche"]
 order: 10
 ---

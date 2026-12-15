@@ -1,5 +1,6 @@
 ---
 title: "Cypher System"
+description: "Cypher System, il sistema di Numenera: regole facili per i giocatori e un master che non tira mai i dadi, pensato per l’esplorazione."
 order: 2
 ---
 

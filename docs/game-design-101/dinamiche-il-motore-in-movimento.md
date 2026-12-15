@@ -1,6 +1,7 @@
 ---
 title: "Dinamiche: il motore in movimento"
-description: "Chi non ha molta esperienza nell’ambito dei giochi da tavoli potrebbe supporre, semplicisticamente, che sia sufficiente avere ben chiare le regole di un gioco per poter immaginare il suo svolgimento senza effettivamente giocarlo. La realtà è ben diversa: la semplice lettura del regolamento spesso riesce a trasmettere solo in parte o per nulla l’idea di ciò che accade davvero nel corso della partita."
+description: "Leggere le regole non basta a immaginare una partita: come nascono le dinamiche di gioco e perché solo giocando si scoprono davvero."
+excerpt: "Chi non ha molta esperienza nell’ambito dei giochi da tavoli potrebbe supporre, semplicisticamente, che sia sufficiente avere ben chiare le regole di un gioco per poter immaginare il suo svolgimento senza effettivamente giocarlo. La realtà è ben diversa: la semplice lettura del regolamento spesso riesce a trasmettere solo in parte o per nulla l’idea di ciò che accade davvero nel corso della partita."
 categories: ["bilanciamento", "dinamiche", "playtesting"]
 order: 8
 ---

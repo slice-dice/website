@@ -1,6 +1,7 @@
 ---
 title: "Tutti i giochi implicano un conflitto"
-description: "Il conflitto è un elemento intrinseco di ogni gioco. Al di fuori di un gioco, il conflitto può essere qualcosa di distruttivo, ma nei giochi assistiamo al meraviglioso paradosso di un conflitto simulato che genera gioco significativo."
+description: "Il conflitto è intrinseco a ogni gioco: il paradosso di uno scontro simulato che genera un gioco significativo."
+excerpt: "Il conflitto è un elemento intrinseco di ogni gioco. Al di fuori di un gioco, il conflitto può essere qualcosa di distruttivo, ma nei giochi assistiamo al meraviglioso paradosso di un conflitto simulato che genera gioco significativo."
 categories: ["conflitto", "dinamiche"]
 order: 6
 ---

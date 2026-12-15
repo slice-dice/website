@@ -1,5 +1,6 @@
 ---
 title: "GURPS"
+description: "GURPS, un sistema simulazionista: prove su 3d6 e personaggi costruiti a punti, con un costo per ogni vantaggio e svantaggio."
 order: 4
 ---
 

@@ -1,6 +1,7 @@
 ---
 title: "Sbrigare le scartoffie"
-description: "Non c’è un formato specifico che una documentazione di gioco deve avere. Ad esempio, il consulente di videogiochi Mark Cerny presenta la sua documentazione in elenchi puntati di massimo una pagina per ogni argomento, perché sostiene che una presentazione semplice sia più facile da leggere e digerire per il suo team. Ma tu usa qualsiasi cosa funzioni bene per te."
+description: "Come scrivere la documentazione di un gioco: non esiste un formato unico, ma un metodo chiaro aiuta chi progetta e chi gioca."
+excerpt: "Non c’è un formato specifico che una documentazione di gioco deve avere. Ad esempio, il consulente di videogiochi Mark Cerny presenta la sua documentazione in elenchi puntati di massimo una pagina per ogni argomento, perché sostiene che una presentazione semplice sia più facile da leggere e digerire per il suo team. Ma tu usa qualsiasi cosa funzioni bene per te."
 categories: ["game design 101"]
 order: 11
 ---

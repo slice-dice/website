@@ -1,5 +1,6 @@
 ---
 title: "Storyteller System"
+description: "Storyteller System, il sistema di Vampiri e del World of Darkness: pool di d10 contro una difficoltà e successi da sommare."
 order: 8
 ---
 

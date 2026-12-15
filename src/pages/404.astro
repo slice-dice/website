@@ -1,12 +1,13 @@
 ---
 import Main from '@/components/Main.astro'
 import Base from '@/layouts/Base.astro'
+import { DEFAULT_OG_IMAGE } from '@/lib/seo'
 
 const buttonClass =
     'decoration-none bg-[#c9493b] px-6 py-4 text-[0.9375rem] text-white transition-colors duration-200 hover:bg-[#e36355] focus:outline-dotted active:bg-[#e36355] sm:text-[1rem] lg:text-[1.0625rem] xl:text-[1.125rem]'
 ---
 
-<Base title="Pagina non trovata">
+<Base title="Pagina non trovata" noindex ogImage={DEFAULT_OG_IMAGE}>
     <Main>
         <header>
             <h1 class="m-0 mb-4 p-0 text-center text-2xl font-bold break-words text-[#CC4A49] sm:mb-6 sm:text-3xl lg:mb-7 lg:text-4xl xl:mb-8 xl:text-5xl">
