@@ -15,7 +15,6 @@ type NavbarDropdownContextType = {
     setIsOpen: Dispatch<SetStateAction<boolean>>
     toggle: () => void
     hasActiveLink: boolean
-    handleDropdownActiveLink: (v: boolean) => void
 }
 
 const NavbarDropdownContext = createContext<NavbarDropdownContextType>({
@@ -23,10 +22,15 @@ const NavbarDropdownContext = createContext<NavbarDropdownContextType>({
     setIsOpen: () => {},
     toggle: () => {},
     hasActiveLink: false,
-    handleDropdownActiveLink: () => {},
 })
 
-function NavbarDropdownProvider({ children }: { children: ReactNode }): ReactElement {
+type NavbarDropdownProps = {
+    children: ReactNode
+    /** Whether one of the dropdown's items links to the current page. */
+    hasActiveLink: boolean
+}
+
+function NavbarDropdownProvider({ children, hasActiveLink }: NavbarDropdownProps): ReactElement {
     const [isOpen, setIsOpen] = useState<boolean>(false)
     const toggle = () => {
         // Close all other dropdowns when opening this one
@@ -47,8 +51,6 @@ function NavbarDropdownProvider({ children }: { children: ReactNode }): ReactEle
         // Toggle this dropdown
         setIsOpen(!isOpen)
     }
-
-    const [hasActiveLink, setHasActiveLink] = useState<boolean>(false)
 
     // When click outside this specific dropdown, close it
     useEffect(() => {
@@ -75,16 +77,11 @@ function NavbarDropdownProvider({ children }: { children: ReactNode }): ReactEle
         return () => document.removeEventListener('keydown', handleKeyDown)
     }, [])
 
-    const handleDropdownActiveLink = (v: boolean) => {
-        setHasActiveLink(v)
-    }
-
     const value = {
         isOpen,
         setIsOpen,
         toggle,
         hasActiveLink,
-        handleDropdownActiveLink,
     }
 
     return <NavbarDropdownContext.Provider value={value}>{children}</NavbarDropdownContext.Provider>
@@ -98,9 +95,9 @@ function useNavbarDropdown(): NavbarDropdownContextType {
     return context
 }
 
-export function NavbarDropdown({ children }: { children: ReactNode }): ReactElement {
+export function NavbarDropdown({ children, hasActiveLink }: NavbarDropdownProps): ReactElement {
     return (
-        <NavbarDropdownProvider>
+        <NavbarDropdownProvider hasActiveLink={hasActiveLink}>
             <div className="navbar-dropdown relative">{children}</div>
         </NavbarDropdownProvider>
     )
@@ -111,7 +108,7 @@ export function NavbarDropdownTrigger({ children }: { children: ReactNode }): Re
 
     return (
         <button
-            className={`dropdown-trigger transition-color flex cursor-pointer items-center gap-2 duration-300 ease-in-out hover:text-[#CC4A49] ${isOpen ? 'text-[#CC4A49]' : ''} ${hasActiveLink && 'underline decoration-[3px] underline-offset-8'}`}
+            className={`dropdown-trigger transition-color flex cursor-pointer items-center gap-2 duration-300 ease-in-out hover:text-[#CC4A49] ${isOpen ? 'text-[#CC4A49]' : ''} ${hasActiveLink ? 'underline decoration-[3px] underline-offset-8' : ''}`}
             onClick={toggle}
         >
             {children}
@@ -132,16 +129,11 @@ export function NavbarDropdownMenu({ children }: { children: ReactNode }): React
 }
 
 export function NavbarDropdownItem({ href, children }: { href: string; children: ReactNode }): ReactElement {
-    const { handleDropdownActiveLink } = useNavbarDropdown()
     const { isActiveLink } = useActiveLink(href)
-
-    useEffect(() => {
-        handleDropdownActiveLink(isActiveLink)
-    }, [isActiveLink, handleDropdownActiveLink])
 
     return (
         <a
-            className={`transition-color flex items-center gap-2 p-4 duration-300 ease-in-out hover:text-[#CC4A49] ${isActiveLink && 'text-[#CC4A49]'}`}
+            className={`transition-color flex items-center gap-2 p-4 duration-300 ease-in-out hover:text-[#CC4A49] ${isActiveLink ? 'text-[#CC4A49]' : ''}`}
             href={href}
         >
             {children}

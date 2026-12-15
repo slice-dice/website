@@ -1,5 +1,5 @@
 import type { ReactElement } from 'react'
-import { routeHref, type Route } from '@/data/routes'
+import { isActivePath, routeHref, type Route } from '@/data/routes'
 import { CurrentPathContext } from '@/hooks/useActiveLink'
 import { NavbarDropdown, NavbarDropdownItem, NavbarDropdownMenu, NavbarDropdownTrigger } from './NavbarDropdown'
 import { NavbarLink } from './NavbarLink'
@@ -20,8 +20,12 @@ export function Navbar({ routes, currentPath }: NavbarProps): ReactElement {
                         const { name, url, icon, items } = route
 
                         if (items && items.length > 0) {
+                            const hasActiveLink = items.some((item) => {
+                                return isActivePath(currentPath, routeHref(route, item))
+                            })
+
                             return (
-                                <NavbarDropdown key={url}>
+                                <NavbarDropdown key={url} hasActiveLink={hasActiveLink}>
                                     <NavbarDropdownTrigger>
                                         <NavIcon name={icon} size={22} />
                                         {name}

@@ -7,7 +7,7 @@ export function NavMenuLink({ href, children }: { href: string; children: ReactN
 
     return (
         <a
-            className={`transition-color flex items-center gap-2 border-t p-4 text-[1.0625rem] duration-300 ease-in-out hover:text-[#CC4A49] ${isActiveLink && 'underline decoration-1 underline-offset-4'}`}
+            className={`transition-color flex items-center gap-2 border-t p-4 text-[1.0625rem] duration-300 ease-in-out hover:text-[#CC4A49] ${isActiveLink ? 'underline decoration-1 underline-offset-4' : ''}`}
             href={href}
         >
             {children}
@@ -83,7 +83,7 @@ export function NavMenuAccordionLink({ href, children }: { href: string; childre
 
     return (
         <a
-            className={`transition-color flex items-center gap-2 border-t p-4 pl-6 text-[1.0625rem] duration-300 ease-in-out hover:text-[#CC4A49] ${isActiveLink && 'text-[#CC4A49]'}`}
+            className={`transition-color flex items-center gap-2 border-t p-4 pl-6 text-[1.0625rem] duration-300 ease-in-out hover:text-[#CC4A49] ${isActiveLink ? 'text-[#CC4A49]' : ''}`}
             href={href}
             onClick={toggleAccordion}
         >
