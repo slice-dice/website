@@ -28,7 +28,7 @@ GURPS punta ad un tipo di **gioco simulazionista** con tiri abilità basati sul 
 
 :::image
 
-![Poker Game di Saul Tepper](/images/sistemi-di-gioco/gurps-1.png 'Poker Game di Saul Tepper')
+![Poker Game di Saul Tepper](./images/gurps-1.png 'Poker Game di Saul Tepper')
 
 *Poker Game* di Saul Tepper.
 :::
@@ -311,7 +311,7 @@ Oltre a questi si possono aggiungere fino a **cinque tratti** ossia caratteristi
 
 :::image
 
-![Pirate di Cristi Balanescu.](/images/sistemi-di-gioco/gurps-2.jpg 'Pirate di Cristi Balanescu.')
+![Pirate di Cristi Balanescu.](./images/gurps-2.jpg 'Pirate di Cristi Balanescu.')
 
 *Pirate* di [Cristi Balanescu](https://www.artstation.com/cristib).
 :::
@@ -366,7 +366,7 @@ L’utilizzo della somma di tre dadi dà origine ad una distribuzione di probabi
 
 :::image
 
-![Bernulli](/images/sistemi-di-gioco/gurps-3.png 'Bernulli')
+![Bernulli](./images/gurps-3.png 'Bernulli')
 :::
 
 Nello schema vedete dalle colonne blu la probabilità che lanciando 3d6 si ottenga un determinato risultato (scala numerica di sinistra) mentre dalla linea rossa vedete la probabilità di riuscita di un tiro che ha il medesimo valore (scala numerica di destra).\
@@ -390,7 +390,7 @@ L’abilità “Coltelli” ha come minimi DX-5 e Spade Corte -3. Il che signifi
 
 :::image
 
-![Grafico interattivo](/images/sistemi-di-gioco/gurps-4.png 'Grafico interattivo')
+![Grafico interattivo](./images/gurps-4.png 'Grafico interattivo')
 
 CLICCA [QUI](/grafici-interattivi/gurps) PER IL GRAFICO INTERATTIVO
 :::
@@ -403,7 +403,7 @@ Il grafico riporta la quantità di successi o fallimenti in 50 tiri con un abili
 
 :::image
 
-![Tracker di Eytan Zana.](/images/sistemi-di-gioco/gurps-5.jpg 'Tracker di Eytan Zana.')
+![Tracker di Eytan Zana.](./images/gurps-5.jpg 'Tracker di Eytan Zana.')
 
 *Tracker* di [Eytan Zana](https://www.artstation.com/eytan).
 :::

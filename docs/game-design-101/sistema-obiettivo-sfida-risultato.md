@@ -26,7 +26,7 @@ Per esempio, Suits descrive così il gioco del golf:
 
 :::image{.rounded}
 
-![Golf](/images/game-design-101/2.png 'Golf')
+![Golf](./images/2.png 'Golf')
 :::
 
 In linea di massima, tutti i giochi sono composti da obiettivi, procedure, regole, risorse, conflitti e risultati.\

@@ -27,7 +27,7 @@ All’interno del sistema è anche prevista la gestione di due aspetti che danno
 
 :::image
 
-![Battlefield di Greg Rutkowski](/images/sistemi-di-gioco/sifrp-1.jpg 'Battlefield di Greg Rutkowski')
+![Battlefield di Greg Rutkowski](./images/sifrp-1.jpg 'Battlefield di Greg Rutkowski')
 
 *Battlefield* di [Greg Rutkowski](https://www.artstation.com/rutkowski).
 :::
@@ -66,7 +66,7 @@ Poi si scelgono i punti cardine del personaggio:\
 
 :::image
 
-![Marchesa’s Decree di Chris Rallis](/images/sistemi-di-gioco/sifrp-2.jpg 'Marchesa’s Decree di Chris Rallis')
+![Marchesa’s Decree di Chris Rallis](./images/sifrp-2.jpg 'Marchesa’s Decree di Chris Rallis')
 
 *Marchesa’s Decree* di [Chris Rallis](https://www.rallisart.com/gallery/#/magic-the-gathering).
 :::
@@ -110,7 +110,7 @@ La classe di difficoltà è così distribuita:\
 
 :::image
 
-![Grafico interattivo](/images/sistemi-di-gioco/sifrp-3.png 'Grafico interattivo')
+![Grafico interattivo](./images/sifrp-3.png 'Grafico interattivo')
 
 CLICCA [QUI](/grafici-interattivi/sifrp) PER IL GRAFICO INTERATTIVO
 :::
@@ -131,7 +131,7 @@ Il risultato finale va a ridurre la salute dell’avversario.
 
 :::image
 
-![Invasion di ManiakS](/images/sistemi-di-gioco/sifrp-4.jpg 'Invasion di ManiakS')
+![Invasion di ManiakS](./images/sifrp-4.jpg 'Invasion di ManiakS')
 
 *Invasion* di [ManiakS](https://www.deviantart.com/maniaks/galleryg).
 :::

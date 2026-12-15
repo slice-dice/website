@@ -77,7 +77,7 @@ article blockquote p {
           Natural size, up to 640px: the width the Next site served its images at.
           A portrait keeps the width it is given.
         */
-        & img:not([width]) {
+        & img:not(.sd-image-author img) {
             @apply h-auto w-auto max-w-[min(100%,640px)];
         }
 
@@ -254,7 +254,7 @@ article blockquote p {
             @apply m-0 mb-4 px-5 text-justify font-bold text-[#cc4a49];
         }
 
-        & .sd-figure img:not([width]) {
+        & .sd-image-block:not(.sd-image-author) .sd-figure img {
             width: 423px;
         }
 

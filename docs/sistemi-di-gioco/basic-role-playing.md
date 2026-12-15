@@ -25,7 +25,7 @@ Il sistema di gioco del d100 nasce con il nome di _Basic Role-Playing (BRP)_ e v
 
 :::image
 
-![Illustrazione di Matt Stawicki](/images/sistemi-di-gioco/basic-role-playing-1.jpg 'Illustrazione di Matt Stawicki')
+![Illustrazione di Matt Stawicki](./images/basic-role-playing-1.jpg 'Illustrazione di Matt Stawicki')
 
 Illustrazione di Matt Stawicki. [Cypher System Rulebook](https://chyper-system.com/art-gallery) © [Monte Cook GamesLLC](https://www.montecookgames.com/).
 :::
@@ -239,7 +239,7 @@ In alcune circostanze, più personaggi potrebbero decidere di aiutarsi tirando l
 
 :::image
 
-![Bird People di Stefan Koidl](/images/sistemi-di-gioco/basic-role-playing-2.jpg 'Bird People di Stefan Koidl')
+![Bird People di Stefan Koidl](./images/basic-role-playing-2.jpg 'Bird People di Stefan Koidl')
 
 *Bird People* di [Stefan Koidl](https://www.artstation.com/stefankoidl).
 :::
@@ -280,7 +280,7 @@ La dinamica è la stessa per il Dado Svantaggio, con la differenza che costringe
 
 :::image
 
-![Grafico interattivo](/images/sistemi-di-gioco/basic-role-playing-3.png 'Grafico interattivo')
+![Grafico interattivo](./images/basic-role-playing-3.png 'Grafico interattivo')
 
 CLICCA [QUI](/grafici-interattivi/basic-role-playing) PER IL GRAFICO INTERATTIVO
 :::
@@ -307,7 +307,7 @@ Nel caso di un confronto fra personaggio e personaggio non giocante, si può seg
 
 :::image
 
-![Detective Patfield](/images/sistemi-di-gioco/basic-role-playing-4.png 'Detective Patfield')
+![Detective Patfield](./images/basic-role-playing-4.png 'Detective Patfield')
 
 *Detective Patfield* di [2DForever](https://www.redbubble.com/people/2dforever/shop).
 :::

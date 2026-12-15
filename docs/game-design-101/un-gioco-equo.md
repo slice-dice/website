@@ -25,7 +25,7 @@ Adams evidenzia anche che **si possono incorporare elementi di casualità per ri
 
 :::image{.rounded}
 
-![Go](/images/game-design-101/10.jpg 'Go')
+![Go](./images/10.jpg 'Go')
 :::
 
 ##### B) Giochi asimmetrici
@@ -54,7 +54,7 @@ Altre tecniche di bilanciamento includono aggiungere un elemento di casualità, 
 
 :::image{.rounded}
 
-![Bilancia](/images/game-design-101/10-1.jpg 'Bilancia')
+![Bilancia](./images/10-1.jpg 'Bilancia')
 :::
 
 Dopo tutto, questa è una competizione e qualcuno deve essere in grado di vincere, alla fine di tutto. Naturalmente, nelle ultime fasi del gioco, la bilancia penderà da una parte, e quando succede, lasciate che penda in maniera significativa. Non c’è nulla di più soddisfacente di una vittoria schiacciante. Fa sentire bene il vincitore e fornisce una rapida, misericordiosa sconfitta al perdente.\

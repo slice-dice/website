@@ -31,7 +31,7 @@ Il metodo più comune è quello di assegnare un valore ad ogni risorsa ed assicu
 
 :::image{.rounded}
 
-![Morra cinese](/images/game-design-101/9.jpg 'Morra cinese')
+![Morra cinese](./images/9.jpg 'Morra cinese')
 :::
 
 **L’esempio più iconico di tutto ciò è morra cinese** (che forse conosci anche come *Sasso Carta Forbice*), dove nessuno degli elementi predomina, perché ce n’è sempre uno che può sconfiggerlo.\

@@ -28,7 +28,7 @@ Opend6 è un sistema ideato negli anni 80 dalla WEG per Star Wars RPG e poi edit
 
 :::image
 
-![Illustrazione di Wojtek Fus](/images/sistemi-di-gioco/opend6-1.png 'Illustrazione di Wojtek Fus')
+![Illustrazione di Wojtek Fus](./images/opend6-1.png 'Illustrazione di Wojtek Fus')
 
 Illustrazione di [Wojtek Fus](https://twitter.com/WojtekFus).
 :::
@@ -125,7 +125,7 @@ Valutate attentamente se inserirli secondo l’ambientazione scelta e secondo il
 
 :::image
 
-![Illustrazione di Stephen Bliss e Anthony MccBain](/images/sistemi-di-gioco/opend6-2.png 'Illustrazione di Stephen Bliss e Anthony MccBain')
+![Illustrazione di Stephen Bliss e Anthony MccBain](./images/opend6-2.png 'Illustrazione di Stephen Bliss e Anthony MccBain')
 
 Illustrazione di Stephen Bliss e Anthony MccBain per Grand Theft Auto IV della Rockstar Games.
 :::
@@ -173,7 +173,7 @@ Secondo il livello di esperienza dei personaggi giocanti, le difficoltà possono
 
 :::image
 
-![Grafico interattivo](/images/sistemi-di-gioco/opend6-3.png 'Grafico interattivo')
+![Grafico interattivo](./images/opend6-3.png 'Grafico interattivo')
 
 CLICCA [QUI](/grafici-interattivi/opend6) PER IL GRAFICO INTERATTIVO
 :::
@@ -200,7 +200,7 @@ Durante uno scontro, l’azione si divide in turni della durata in gioco di 10 s
 
 :::image
 
-![Speeder Chase di Cristi Balanescu](/images/sistemi-di-gioco/opend6-4.jpg 'Speeder Chase di Cristi Balanescu')
+![Speeder Chase di Cristi Balanescu](./images/opend6-4.jpg 'Speeder Chase di Cristi Balanescu')
 
 *Speeder Chase* di [Cristi Balanescu](https://www.artstation.com/cristib).
 :::

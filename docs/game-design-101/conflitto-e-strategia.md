@@ -23,7 +23,7 @@ Gli scacchi sono un classico gioco strategico perché non contengono elementi di
 
 :::image{.rounded}
 
-![Labirinto](/images/game-design-101/7.jpg 'Labirinto')
+![Labirinto](./images/7.jpg 'Labirinto')
 :::
 
 La tattica ha invece a che fare con l’esecuzione di un piano e con il processo di raggiungimento degli obiettivi che la strategia richiede. La tattica riguarda anche il rispondere ad eventi o condizioni inaspettate, che possono includere nuove informazioni o la sfortuna. Anche gli scacchi hanno una componente tattica: l’avversario potrebbe fare una mossa che il giocatore non ha anticipato e rispondere alle mosse inaspettate richiede abilità tattiche.\
@@ -38,7 +38,7 @@ La sopravvivenza riguarda la difesa personale, ma molti giochi richiedono al gio
 \
 **Un’altra tipologia di sfida che implica un conflitto è la gestione del sistema economico**. Un’economia è un sistema in cui le risorse si muovono, o fisicamente da un posto all’altro, o concettualmente da un proprietario all’altro. Non si deve trattare necessariamente del denaro; può trattarsi di qualsiasi tipo di risorsa che possa essere creata, mossa, accumulata, guadagnata, scambiata o distrutta. La maggior parte dei giochi contiene un sistema economico di qualche tipo. Persino un *first person shooter* ha un’economia di base: si ottengono munizioni trovandole o prendendole dai cadaveri degli avversari e si consumano sparando. Le sfide di stampo economico sono definite in termini di flusso delle risorse. In molti giochi, la sfida è semplicemente quella di accumulare qualcosa: ricchezze, punti o qualsiasi altra cosa di intrinseco valore. Richiedere ai giocatori di raggiungere un bilanciamento in un sistema economico costituisce una sfida più interessante del semplice accumulare punti, specialmente se vengono dati loro diversi tipi di risorse da gestire.
 
-:::image{.rounded .author src="/images/game-design-101/ernest-adams.jpg" alt="Ernest Adams in un disegno di sarahbevan11" width="230" height="334"}
+:::image{.rounded .author src="./images/ernest-adams.jpg" alt="Ernest Adams in un disegno di sarahbevan11" width="230" height="334"}
 
 *Ernest Adams* in un disegno di sarahbevan11
 :::

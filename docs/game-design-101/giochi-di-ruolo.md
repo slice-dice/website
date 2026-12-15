@@ -22,7 +22,7 @@ Dalla descrizione di Gygax sembrerebbe che i giochi di ruolo multiplayer non sia
 
 :::image{.rounded}
 
-![Dadi](/images/game-design-101/13.jpg 'Dadi')
+![Dadi](./images/13.jpg 'Dadi')
 :::
 
 Ma questa sembra anche una **conclusione ridicola** perché i giochi di ruolo sono strettamente intrecciati allo sviluppo stesso del concetto di gioco e della cultura ludica in generale.\
@@ -41,7 +41,7 @@ A volte la risposta alla domanda se un gioco è un gioco giace negli occhi di ch
 Invece di vedere queste situazioni come una rottura della definizione, dobbiamo considerarle preziose opportunità per comprendere la complessità dei giochi.\
 Lo spazio intorno ai margini di definizioni rigide offre terreno fertile per riflessioni ed indagini. In questi spazi di gioco ambigui, gli assunti vengono messi alla prova e le definizioni possono, col tempo, persino cambiare.
 
-:::image{.rounded .author src="/images/game-design-101/eric-zimmerman-katie-salen.png" alt="Eric Zimmerman & Katie Salen" width="416" height="228"}
+:::image{.rounded .author src="./images/eric-zimmerman-katie-salen.png" alt="Eric Zimmerman & Katie Salen" width="416" height="228"}
 :::
 
 #### (*) Eric Zimmerman è una game designer e co-fondatore di GameLab. Ha insegnato in molte università americane, dal MIT alla Parsons School of Design e si occupa di giochi specialmente dal punto di vista accademico.

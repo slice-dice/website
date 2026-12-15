@@ -70,24 +70,24 @@ Inserisci un'ancora prima di ogni sezione che hai elencato nell'indice: il testo
 
 ```markdown
 :::image
-![Descrizione dell'immagine](/images/sistemi-di-gioco/nome-immagine.jpg 'Titolo dell'immagine')
+![Descrizione dell'immagine](./images/nome-immagine.jpg 'Titolo dell'immagine')
 
 Testo della didascalia, eventualmente con un [link](/qualcosa).
 :::
 ```
 
-La prima riga è l'immagine, il paragrafo dopo (facoltativo) è la didascalia. Per un'immagine rotonda:
+La prima riga è l'immagine, il paragrafo dopo (facoltativo) è la didascalia. Le immagini stanno nella cartella `images` della sezione (ad esempio `docs/sistemi-di-gioco/images/`) e si richiamano con `./images/...`: il sito le converte e le ridimensiona da sé. Per un'immagine rotonda:
 
 ```markdown
 :::image{.rounded}
-![Descrizione](/images/nome-immagine.jpg 'Titolo')
+![Descrizione](./images/nome-immagine.jpg 'Titolo')
 :::
 ```
 
 Per il ritratto di un autore, con dimensioni fisse:
 
 ```markdown
-:::image{.rounded .author src="/images/game-design-101/nome-autore.jpg" alt="Nome Autore" width="300" height="300"}
+:::image{.rounded .author src="./images/nome-autore.jpg" alt="Nome Autore" width="300" height="300"}
 _Nome Autore_ in un disegno di...
 :::
 ```
@@ -196,7 +196,7 @@ Questo sistema di gioco è stato creato per... ecc.
 :::
 
 :::image
-![Illustrazione](/images/sistemi-di-gioco/nome-immagine.jpg 'Titolo')
+![Illustrazione](./images/nome-immagine.jpg 'Titolo')
 
 Descrizione dell'immagine e crediti.
 :::

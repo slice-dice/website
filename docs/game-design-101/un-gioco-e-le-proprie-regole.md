@@ -17,7 +17,7 @@ Dobbiamo procedere con cautela. La probabilità è piuttosto insidiosa – la ma
 
 :::image{.rounded}
 
-![Regole](/images/game-design-101/3.jpg 'Regole')
+![Regole](./images/3.jpg 'Regole')
 :::
 
 Alcune regole di base per capirci qualcosa.\

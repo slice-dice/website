@@ -17,7 +17,7 @@ Alcuni sosterranno che questi giochi sono vecchi e conseguentemente immeritevoli
 
 :::image{.rounded}
 
-![Playing field di Ranganath Krishnamani](/images/game-design-101/1.jpg 'Playing field di Ranganath Krishnamani')
+![Playing field di Ranganath Krishnamani](./images/1.jpg 'Playing field di Ranganath Krishnamani')
 
 *Playing field* di **Ranganath Krishnamani**
 :::

@@ -28,7 +28,7 @@ Cypher System è pensato per concentrarsi sull’esplorazione di mondi, rovine e
 
 :::image
 
-![Illustrazione di Marco Caradonna](/images/sistemi-di-gioco/cypher-system-1.png 'Illustrazione di Marco Caradonna')
+![Illustrazione di Marco Caradonna](./images/cypher-system-1.png 'Illustrazione di Marco Caradonna')
 
 Illustrazione di Marco Caradonna. [Cypher System Rulebook](https://chyper-system.com/art-gallery) © [Monte Cook GamesLLC](https://www.montecookgames.com/).
 :::
@@ -92,7 +92,7 @@ L’ultima statistica che si trova nella scheda del personaggio è la **Tenacia*
 
 :::image
 
-![Illustrazione di Stefan Koidl](/images/sistemi-di-gioco/cypher-system-2.png 'Illustrazione di Stefan Koidl')
+![Illustrazione di Stefan Koidl](./images/cypher-system-2.png 'Illustrazione di Stefan Koidl')
 
 Illustrazione di [Stefan Koidl](https://www.artstation.com/stefankoidl).
 :::
@@ -151,7 +151,7 @@ Ogni applicazione della Tenacia permette di abbassare il livello di difficoltà 
 
 :::image
 
-![Grafico interattivo](/images/sistemi-di-gioco/cypher-system-3.png 'Grafico interattivo')
+![Grafico interattivo](./images/cypher-system-3.png 'Grafico interattivo')
 
 CLICCA [QUI](/grafici-interattivi/cypher-system) PER IL GRAFICO INTERATTIVO
 :::
@@ -217,7 +217,7 @@ Come accennato prima, esiste un altro modo per ottenere punti esperienza al di l
 
 :::image
 
-![Illustrazione di Kieran Yanner](/images/sistemi-di-gioco/cypher-system-4.png 'Illustrazione di Kieran Yanner')
+![Illustrazione di Kieran Yanner](./images/cypher-system-4.png 'Illustrazione di Kieran Yanner')
 
 Illustrazione di Kieran Yanner. [Cypher System Rulebook](https://chyper-system.com/art-gallery) © [Monte Cook GamesLLC](https://www.montecookgames.com/).
 :::

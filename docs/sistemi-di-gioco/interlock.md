@@ -25,7 +25,7 @@ Interlock è noto per essere il sistema nativo di Cyberpunk 2020 e sue reincarna
 
 :::image
 
-![Illustrazione di Syd Mead](/images/sistemi-di-gioco/interlock-1.png 'Illustrazione di Syd Mead')
+![Illustrazione di Syd Mead](./images/interlock-1.png 'Illustrazione di Syd Mead')
 
 Illustrazione di Syd Mead per BladeRunner2019.
 :::
@@ -79,7 +79,7 @@ Il manuale di CP2020 offre anche un interessante sistema di creazione automatica
 
 :::image
 
-![Aleph di leadheavy](/images/sistemi-di-gioco/interlock-2.png 'Aleph di leadheavy')
+![Aleph di leadheavy](./images/interlock-2.png 'Aleph di leadheavy')
 
 *Aleph* di leadheavy.
 :::
@@ -110,7 +110,7 @@ Ci possono anche essere casi che richiedono **tiri contrapposti**: ad esempio Me
 
 :::image
 
-![Infestation (War Z) di Andrey Denisov](/images/sistemi-di-gioco/interlock-3.png 'Infestation (War Z) di Andrey Denisov')
+![Infestation (War Z) di Andrey Denisov](./images/interlock-3.png 'Infestation (War Z) di Andrey Denisov')
 
 *Infestation (War Z)* di [Andrey Denisov](https://www.deviantart.com/andreydenisov/art/infestation-War-z-381303520).
 :::
@@ -120,7 +120,7 @@ Ci possono anche essere casi che richiedono **tiri contrapposti**: ad esempio Me
 
 :::image
 
-![Grafico interattivo](/images/sistemi-di-gioco/interlock-4.png 'Grafico interattivo')
+![Grafico interattivo](./images/interlock-4.png 'Grafico interattivo')
 
 CLICCA [QUI](/grafici-interattivi/interlock) PER IL GRAFICO INTERATTIVO
 :::

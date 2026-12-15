@@ -29,7 +29,7 @@ Le altre due categorie menzionate da Epstein descrivono ciò che normalmente ass
 
 :::image{.rounded}
 
-![Gioco d'azzardo](/images/game-design-101/4.jpg 'Gioco d\'azzardo')
+![Gioco d'azzardo](./images/4.jpg 'Gioco d\'azzardo')
 :::
 
 Per esempio, giocare alla Roulette consiste nello scommettere sul possibile risultato di un giro e poi vedere quale risultato randomico esce fuori. C’è una dose di incertezza nel girare la ruota della roulette, ma la percentuale di probabilità che ricorra un particolare risultato e la conseguente sconfitta o vittoria può essere calcolata precisamente. Sui trentuno numeri della roulette, 15 sono rossi, 15 sono neri e lo zero non è né l’uno nell’altro. Se scommetti sul rosso, hai una chances di vincere del 48.39%.\
@@ -44,7 +44,7 @@ Nonostante i giochi di pura certezza siano estremamente rari, i giochi di puro r
 
 In entrambi i casi, l’obiettivo resta quello di **dare ai giocatori scelte significative all’interno del sistema** di gioco.
 
-:::image{.rounded .author src="/images/game-design-101/eric-zimmerman-katie-salen.png" alt="Eric Zimmerman & Katie Salen" width="416" height="228"}
+:::image{.rounded .author src="./images/eric-zimmerman-katie-salen.png" alt="Eric Zimmerman & Katie Salen" width="416" height="228"}
 :::
 
 #### (*) Eric Zimmerman è una game designer e co-fondatore di GameLab. Ha insegnato in molte università americane, dal MIT alla Parsons School of Design e si occupa di giochi specialmente dal punto di vista accademico.

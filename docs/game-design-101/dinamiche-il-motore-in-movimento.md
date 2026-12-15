@@ -24,7 +24,7 @@ In altri termini, mentre le meccaniche descrivono ciò che il giocatore può o n
 
 :::image{.rounded}
 
-![Poker](/images/game-design-101/8.jpg 'Poker')
+![Poker](./images/8.jpg 'Poker')
 :::
 
 Torniamo, per esempio, al gioco del Poker citato prima: cos’è che favorisce la dinamica del bluff?\
@@ -48,7 +48,7 @@ Molti di questi sono talmente ricorrenti che hanno persino un nome: *runaway lea
 
 Possiamo addirittura azzardare quanto segue: **nessuna meccanica è, di per sé, funzionante o non funzionante**, giusta o sbagliata; **esistono solo meccaniche più o meno adatte** in relazione alle dinamiche che si vogliono generare.
 
-:::image{.rounded .author src="/images/game-design-101/walter-nuccio.jpg" alt="Walter Nuccio" width="300" height="300"}
+:::image{.rounded .author src="./images/walter-nuccio.jpg" alt="Walter Nuccio" width="300" height="300"}
 :::
 
 #### (*) Walter Nuccio è un progettista software e game designer italiano. Si occupa di giochi da tavolo e giochi di carte ed è frequentemente ospite delle maggiori fiere dedicate al mondo geek.

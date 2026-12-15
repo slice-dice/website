@@ -39,7 +39,7 @@ I prodotti simili sono per l’appunto opere simili al tuo che aiutano il lettor
 
 :::image{.rounded}
 
-![Illustrazione di Joey Guidone](/images/game-design-101/11.jpg 'Illustrazione di Joey Guidone')
+![Illustrazione di Joey Guidone](./images/11.jpg 'Illustrazione di Joey Guidone')
 
 Illustrazione di Joey Guidone
 :::
@@ -74,7 +74,7 @@ Mentre scrivi il GDD, ricordati sempre una cosa importantissima:\
 Intendo dire che i giochi sono un qualcosa di vivo. Il game design cambia, fluisce, muta ed evolve. Se non lasci che la tua idea di gioco cuocia a fuoco lento (proprio come il chili!), potresti perderti una grande idea o mancare l’opportunità di creare un gameplay veramente figo.\
 Alla fine di tutto, **molte delle cose che scriverai nel documento diventeranno obsolete**. Ma hai bisogno di un punto di partenza e un GDD ti dà una piattaforma di lancio da cui levarti in volo.
 
-:::image{.rounded .author src="/images/game-design-101/scott-rogers.jpg" alt="Scott Rogers" width="225" height="225"}
+:::image{.rounded .author src="./images/scott-rogers.jpg" alt="Scott Rogers" width="225" height="225"}
 :::
 
 #### (*) Scott Rogers è un game designer, sviluppatore di videogiochi ed esperto di realtà virtuale. È il game designer dietro Pac-Man World e God of War.

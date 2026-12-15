@@ -21,7 +21,7 @@ Potresti chiederti quanti giri di collaudo siano necessari prima che il gioco si
 
 :::image{.rounded}
 
-![Loop](/images/game-design-101/12.png 'Loop')
+![Loop](./images/12.png 'Loop')
 :::
 
 Ci sono vari modi per testare il gioco (focus group con i potenziali giocatori e test di funzionalità generale ad esempio) ma la parte più importante è la fase in cui i giocatori provano a giocare e verificano se l’esperienza è quella che si aspettavano.\
