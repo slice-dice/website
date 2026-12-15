@@ -9,7 +9,7 @@ import { defineConfig, fontProviders } from 'astro/config'
 import { slicendiceDirectives } from './src/lib/markdown/directives.ts'
 
 export default defineConfig({
-    site: 'https://www.slicendice.it',
+    site: 'https://slicendice.it',
 
     // URLs without a trailing slash, as on the Next site: `/faq`, not `/faq/`.
     // Cloudflare serves `faq/index.html` at `/faq` (`html_handling` in wrangler.jsonc).

@@ -10,5 +10,5 @@
         // Missing pages get the site's 404.
         "not_found_handling": "404-page",
     },
-    "routes": [{ "pattern": "www.slicendice.it", "custom_domain": true }],
+    "routes": [{ "pattern": "slicendice.it", "custom_domain": true }],
 }
