@@ -46,7 +46,6 @@ export default defineConfig({
             // The site keeps its own look: JAAMD's styles apply to `.jaamd-content`,
             // which the pages do not use. The client script still enhances the articles.
             selector: '.sd-article',
-            defaultVariables: false,
             features: {
                 headingLinks: false,
                 lightbox: false,

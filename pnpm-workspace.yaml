@@ -3,6 +3,7 @@ allowBuilds:
     sharp: true
     workerd: true
 minimumReleaseAgeExclude:
+    - '@jaamd/*'
     - '@oxfmt/binding-android-arm-eabi@0.83.0'
     - '@oxfmt/binding-android-arm64@0.83.0'
     - '@oxfmt/binding-darwin-arm64@0.83.0'

@@ -57,7 +57,7 @@ const schemas = breadcrumbs ? [...structuredData, breadcrumbStructuredData(site,
         <link rel="sitemap" href="/sitemap-index.xml" />
         <ClientRouter />
 
-        <!-- Default metadata; a layout of the blog (JAAB) replaces it through this slot. -->
+        <!-- Default metadata; a page can replace it through this slot. -->
         <slot name="head">
             <title>{fullTitle}</title>
             <meta name="description" content={description} />
