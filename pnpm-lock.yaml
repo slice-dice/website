@@ -195,8 +195,8 @@ importers:
         specifier: ^3.7.8
         version: 3.7.8
       '@jaamd/astro':
-        specifier: ^3.0.1
-        version: 3.0.1(astro@7.5.1(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(satteri@0.11.7)(supports-color@10.2.2)
+        specifier: ^3.1.0
+        version: 3.1.0(astro@7.5.1(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(satteri@0.11.7)(supports-color@10.2.2)
       '@tailwindcss/vite':
         specifier: ^4.3.5
         version: 4.3.5(vite@8.4.2(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
@@ -1068,8 +1068,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@jaamd/astro@3.0.1':
-    resolution: {integrity: sha512-XHYTxhkFfkpO9RyOh9ipNB80hEmseYufBHtE2LoQ0NbrwxeZt2ybhocMNCIXzsgMmT3OSfWxbrRZ5vYVz3wKlg==}
+  '@jaamd/astro@3.1.0':
+    resolution: {integrity: sha512-2yTRl4ay1xsA/hJ8Re3bSqb1Bb0KODG7vIdtX2Wt2V7NIOhDbmZjQ9Xyq6XbXq9T5qmk/ibytU1lPhAjgo8kAQ==}
     engines: {node: '>=22.23.4'}
     peerDependencies:
       '@astrojs/markdown-remark': ^7.3.0
@@ -1081,8 +1081,8 @@ packages:
       '@astrojs/starlight':
         optional: true
 
-  '@jaamd/core@3.0.1':
-    resolution: {integrity: sha512-nXLLePw4nNTE81skapNXT1kY++ls/XE0uWBMorZ6FDse+6jdUd9yJv9NMAj161SpFNuslOTWqMS8954eK1D2Rg==}
+  '@jaamd/core@3.1.0':
+    resolution: {integrity: sha512-wDsf+/qVFawOaSqrMuJxsEorn7Oamtc5Ag8T/sZ8FGfp5hKACVdY5lOHoAHx0BIGuy6j7GVt/1fPm+KIL6HTSA==}
     engines: {node: '>=22.23.4'}
     peerDependencies:
       satteri: '>=0.10.0 <1'
@@ -3963,15 +3963,15 @@ snapshots:
   '@img/sharp-win32-x64@0.35.6':
     optional: true
 
-  '@jaamd/astro@3.0.1(astro@7.5.1(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(satteri@0.11.7)(supports-color@10.2.2)':
+  '@jaamd/astro@3.1.0(astro@7.5.1(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(satteri@0.11.7)(supports-color@10.2.2)':
     dependencies:
-      '@jaamd/core': 3.0.1(satteri@0.11.7)(supports-color@10.2.2)
+      '@jaamd/core': 3.1.0(satteri@0.11.7)(supports-color@10.2.2)
       astro: 7.5.1(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
     transitivePeerDependencies:
       - satteri
       - supports-color
 
-  '@jaamd/core@3.0.1(satteri@0.11.7)(supports-color@10.2.2)':
+  '@jaamd/core@3.1.0(satteri@0.11.7)(supports-color@10.2.2)':
     dependencies:
       '@types/hast': 3.0.5
       '@types/mdast': 4.0.4
